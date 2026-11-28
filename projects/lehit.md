@@ -1,0 +1,70 @@
+# lehit
+
+Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+
+| Field | Value |
+|-------|-------|
+| Type | own-product |
+| Platform | ios (macOS planned) |
+| Status | active |
+| Repository | https://github.com/anna-astakhov/lehit (private) |
+| Live | — (not released) |
+| Client | — |
+| Package | — |
+| Started | 2026-10-26 |
+
+## Goal
+
+Collect English words while reading, without friction: select a word and a card builds itself (English definition, transcription, the sentence it came from), then learn it on the phone. Audience B1–C1, global market. This is the **first iOS pilot** (Anna, 2026-11-28): the target is an App Store release plus a case study ([portfolio strategy](../studio/portfolio-strategy.md)).
+
+## Product scope
+
+The full product stays in scope (Anna, 2026-11-28); the order of releases is not decided yet. Summary, from the project's [`docs/tech-map.md`](https://github.com/anna-astakhov/lehit/blob/main/docs/tech-map.md):
+
+- Capture: manual "+", camera (photo of a page or object), import (song, file), iOS Action extension, Safari and Chrome extensions, macOS app.
+- Card: monolingual definition from a bundled dictionary (Wiktionary), sense picked from the sentence, transcription, speech; translation only as an option.
+- Learning: cards ("know / still learning") and a daily test with a five-step exercise ladder; scheduling with FSRS.
+- Collecting: packs (presents you open), a collection, decks; onboarding with a "Your collection" machine and an intro pack.
+- Later in the plan: widgets, CloudKit sync between devices.
+
+## Technical state (2026-11-28)
+
+- Base: **Lehit 2**, the latest iteration, on `main` (commit `2c2703e`). It uses native iOS controls with the iOS 26 glass (system tab bar, navigation, sheets, menus, SF Symbols); only the card, pack and deck are custom 3D objects.
+- Builds with Xcode 27.2 for the iPhone simulator; runs on Anna's iPhone with a free Apple ID.
+- Size: about 195 Swift files and 23k lines, 27 test files, 96 commits.
+- Minimum iOS 26 ([ADR 0003](../decisions/0003-ios-minimum-version.md)); SwiftUI with `@Observable` and a shared Swift package `VocabKit` for logic ([ADR 0004](../decisions/0004-ios-app-architecture.md)); SwiftData with a CloudKit-compatible schema, local store for now ([ADR 0005](../decisions/0005-ios-persistence.md)).
+- Waiting for the Apple Developer Program: App Group (share sheet saving words), CloudKit sync, TestFlight.
+
+## Where things live
+
+- Project rules: `CLAUDE.md` in the repo (in Ukrainian, predates the studio setup).
+- Product and architecture: [`docs/tech-map.md`](https://github.com/anna-astakhov/lehit/blob/main/docs/tech-map.md); one file per flow in [`docs/flows/`](https://github.com/anna-astakhov/lehit/tree/main/docs/flows).
+- Open questions (77 on 2026-11-28, most for Anna): [`docs/open-questions.md`](https://github.com/anna-astakhov/lehit/blob/main/docs/open-questions.md).
+- Checks: `tools/check.sh` (key-decision checks, core tests, screenshots); screens: `tools/screens.sh <screen>` opens any state with `-LehitScreen`.
+- Design: Figma file "Lehit-main".
+- Older local branches (`classic`, `exp/system-ui`, `feat/onboarding-2`, `feat/review-3`) stay on Anna's Mac only; everything except `exp/system-ui` is already in `main`.
+
+## Milestones
+
+| Date | Milestone | Record (approval revision, release tag, version) |
+|------|-----------|--------------------------------------------------|
+| 2026-10-26 | Project started: dictionary tooling, `VocabKit` core | first commit |
+| 2026-11-23 | Lehit 2 rework: packs, collection, decks, new design system | `docs/flows/packs-collection-decks.md` |
+| 2026-11-24 | Native iOS controls with glass replace custom controls | `CLAUDE.md`, key decisions |
+| 2026-11-28 | Chosen as the first iOS pilot; private GitHub repo created | `main` at `2c2703e` |
+
+## Lessons for the studio
+
+- The pilot's stack choices became studio defaults: ADRs 0003–0005.
+
+## Open questions
+
+- Release order: which part of the full scope goes to the App Store first. Not yet decided.
+- Moving Lehit into the studio workflow (English `AGENTS.md`, OpenSpec changes per [ADR 0001](../decisions/0001-studio-sdd-setup.md)) or keeping its own `CLAUDE.md` and `docs/flows/`. Not yet decided.
+- Bundle ID: Lehit uses `com.astakhova.lehit2` (App Group `group.com.astakhova.lehit2`). The studio prefix is not decided yet; the recommended value is `com.annaastakhova` (see [`runbooks/new-ios-project.md`](../runbooks/new-ios-project.md)). Remind Anna before the first TestFlight build, since the bundle ID cannot change after the app is created in App Store Connect.
+- Wiktionary CC BY-SA share-alike terms for the bundled dictionary: check before release (from the project's tech map).
+- Public code for the portfolio: the repo is private; whether and when to open it (dictionary data licences). Not yet decided.
+
+## Portfolio
+
+- Case study: planned, `portfolio/lehit.md` once there is a release.

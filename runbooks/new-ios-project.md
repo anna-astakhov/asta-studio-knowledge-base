@@ -12,7 +12,7 @@ When to use: starting a new iOS app. Skill: `asta-studio-ios:ios-setup` walks th
 ## 2. Create the Xcode project (Anna, 2 minutes)
 
 Xcode → **File** → **New** → **Project…** → **iOS** → **App** → Next:
-- Product Name: the app name; Team: Anna's team; Organization Identifier: not decided yet; Anna decides before the first App Store release (recommended `com.annaastakhova`, from her domain). Until then use it as a working value and remind her before the first TestFlight build.
+- Product Name: the app name; Team: Anna's team; Organization Identifier: not decided yet; Anna decides before the first App Store release (recommended `com.annaastakhova`, from her domain). Until then use it as a working value and remind her before the first TestFlight build. The first pilot, [Lehit](../projects/lehit.md), currently uses `com.astakhova`.
 - Interface: **SwiftUI**; Language: **Swift**; Storage and tests: as agreed in step 1.
 - Save it in the projects folder, with **Create Git repository on my Mac** ticked.
 
@@ -20,15 +20,15 @@ Why Anna does this step: Xcode creates signing and project settings correctly in
 
 ## 3. Repository and studio setup (Claude)
 
-- `.gitignore` for Xcode (`xcuserdata/`, `DerivedData/`, `.DS_Store`, `*.xcuserstate`).
+- `.gitignore` for Xcode (`xcuserdata/`, `DerivedData/`, `.DS_Store`, `.swiftpm/`, `build/`) plus secrets and signing files (`.env*`, `GoogleService-Info.plist`, `*.p8`, `*.p12`, `*.mobileprovision`).
 - `README.md`, `AGENTS.md` (commands: build, test, run in simulator) and `CLAUDE.md` pointing to `AGENTS.md`.
 - `openspec init` with the studio schema `asta-studio` (done by `asta-studio-core:spec` on first use).
-- First commit, then a private GitHub repo in Anna's account (**Anna** creates it on github.com; Claude pushes).
+- First commit, then a private GitHub repo in Anna's account: with Anna's OK, Claude creates it with `gh repo create <name> --private --source . --remote origin` and pushes `main`.
 
 ## 4. First change
 
 - The core flow as the first OpenSpec change: `asta-studio-core:explore` → `asta-studio-core:spec` → `asta-studio-core:build`.
-- Open decisions from [`../platforms/ios/README.md`](../platforms/ios/README.md) (minimum iOS, architecture, persistence) are made here and recorded as ADRs.
+- Start from the studio defaults: minimum iOS ([ADR 0003](../decisions/0003-ios-minimum-version.md)), architecture ([ADR 0004](../decisions/0004-ios-app-architecture.md)), persistence ([ADR 0005](../decisions/0005-ios-persistence.md)). A deviation is recorded in the app's own repo with its reason.
 
 ## Done when
 
