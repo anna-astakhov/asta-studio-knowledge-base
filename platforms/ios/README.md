@@ -11,13 +11,13 @@ Native iOS apps built as portfolio projects (see [`../../studio/portfolio-strate
 | UI | SwiftUI | Decided |
 | IDE and build | Xcode 27.2 (27B52) on Anna's Mac; Claude builds with `xcodebuild` and drives the simulator with `xcrun simctl` | Decided |
 | Specs | OpenSpec with the studio schema `asta-studio` | Decided ([ADR 0001](../../decisions/0001-studio-sdd-setup.md)) |
-| Minimum iOS version | Not yet decided | Decide in the first pilot |
-| App architecture | Not yet decided | Decide in the first pilot |
-| Persistence | Not yet decided | Decide per app; prefer the simplest that works (e.g. SwiftData or files) |
+| Minimum iOS version | iOS 26 | Decided ([ADR 0003](../../decisions/0003-ios-minimum-version.md)) |
+| App architecture | SwiftUI + `@Observable`, domain logic in a local Swift package | Decided ([ADR 0004](../../decisions/0004-ios-app-architecture.md)) |
+| Persistence | SwiftData with a CloudKit-compatible schema, local first | Decided ([ADR 0005](../../decisions/0005-ios-persistence.md)); tiny apps may use files |
 | Backend | Not yet decided | Only when an app truly needs sync or accounts |
 | Monetisation | Not yet decided | Decide per app |
 
-Each "decide in the first pilot" item becomes an ADR in [`../../decisions/`](../../decisions/README.md) so the next app starts from it.
+The first pilot is [Lehit](../../projects/lehit.md). Each "decide in the first pilot" item became an ADR in [`../../decisions/`](../../decisions/README.md) so the next app starts from it.
 
 ## Checklists
 
@@ -36,4 +36,3 @@ Each "decide in the first pilot" item becomes an ADR in [`../../decisions/`](../
 ## Open questions
 
 - Individual or organisation membership when Anna enrols: Not yet documented.
-- First app: Anna has a started project; to be registered in `projects/` once it is in a repo.

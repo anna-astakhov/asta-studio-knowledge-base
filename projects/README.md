@@ -9,6 +9,7 @@ Every project gets a one-page card: `<repo-name>.md`, created from [`_template.m
 | template-site-builder | Studio tool (former web delivery kit) | Web | closed (ADR 0002) | [card](template-site-builder.md) |
 | sukhovilova-site | Client site | Web | live | [card](sukhovilova-site.md) |
 | mono-page | Own (personal holding page) | Web | live | [card](mono-page.md) |
+| lehit | Own product (first iOS pilot) | iOS | active | [card](lehit.md) |
 
 Types: `client`, `own-product`, `studio-tool`, `learning`.
 Statuses: `lead`, `active`, `live`, `care`, `paused`, `closed`.
@@ -22,4 +23,4 @@ Not registered on purpose (Anna, 2026-11-28: not active): `nhpchk-cakes`, `portf
 
 ## Open questions
 
-- iOS app already started: being moved into a repo (2026-11-28); card follows.
+- None.
