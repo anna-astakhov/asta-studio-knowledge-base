@@ -8,4 +8,5 @@ Architecture decision records for choices that affect more than one project. A d
 
 | ADR | Title | Status | Date |
 |-----|-------|--------|------|
-| [0001](0001-studio-sdd-setup.md) | Studio knowledge base + plugin marketplace + OpenSpec | accepted | 2026-11-28 |
+| [0001](0001-studio-sdd-setup.md) | Studio knowledge base + plugin marketplace + OpenSpec | accepted (web-client part superseded by 0002) | 2026-11-28 |
+| [0002](0002-retire-web-kit.md) | Retire the web kit; Astro + Cloudflare; review panel as its own tool | proposed | 2026-11-28 |

@@ -1,6 +1,6 @@
 # Web kit engineering review
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: open
+Owner: Anna | Last reviewed: 2026-11-28 | Status: closed
 
 Time box: Not yet set (proposal: two sessions).
 
@@ -28,12 +28,12 @@ Facts, not verdicts. Each needs checking against the live repository.
 
 ## Findings
 
-Not yet documented.
+Not run in full. During onboarding Anna decided the kit is no longer needed, which made a detailed review moot.
 
 ## Recommendation
 
-Not yet documented.
+Retire the kit; keep the review panel as a standalone tool and the studio defaults (form, consent, legal, SEO) in the KB.
 
 ## Outcome
 
-Not yet documented.
+[ADR 0002](../decisions/0002-retire-web-kit.md), 2026-11-28.

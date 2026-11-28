@@ -4,7 +4,7 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
 | Folder | Content |
 |--------|---------|
-| [`web/`](web/README.md) | Client websites: the web kit, launch checklist |
+| [`web/`](web/README.md) | Client websites: defaults, launch checklist |
 | [`ios/`](ios/README.md) | Native iOS apps: stack, HIG checklist, release checklist |
 | [`shared/`](shared/accounts-and-ownership.md) | Accounts and ownership, rules for secrets |
 

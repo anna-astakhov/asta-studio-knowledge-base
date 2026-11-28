@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-When to use: a client site is live and passed the launch check. Agree with the client **before the release** what they keep and what Anna keeps (hosting and care by Anna, or a full transfer). The kit's runbook section 10 has the kit-specific details.
+When to use: a client site is live and passed the launch check. Agree with the client **before the release** what they keep and what Anna keeps (hosting and care by Anna, or a full transfer).
 
 ## 1. Accounts the client owns (Anna + client)
 
@@ -34,5 +34,5 @@ Skill: `asta-studio-web:handoff` drafts this note in the client's language.
 
 ## 5. Close the loop
 
-- [ ] Anything that broke during the project, or a variant worth reusing: [`../feedback/kit-backlog.md`](../feedback/kit-backlog.md).
+- [ ] Anything that broke during the project, or a piece worth reusing: noted via `asta-studio-core:reflect`.
 - [ ] Short reflection: `asta-studio-core:reflect`.

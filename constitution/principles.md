@@ -4,7 +4,7 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
 ## 1. Agree before building
 
-Visible work starts from an agreed spec: a client approval in the review flow (web client projects) or an OpenSpec change (iOS apps, the web kit itself). Small fixes are the exception; see [`work-lanes.md`](work-lanes.md).
+Visible work starts from an agreed spec: an OpenSpec change (iOS apps and client sites), with the client's approval recorded for client stages. Small fixes are the exception; see [`work-lanes.md`](work-lanes.md).
 
 ## 2. Simplicity first
 

@@ -6,7 +6,7 @@ Every project gets a one-page card: `<repo-name>.md`, created from [`_template.m
 
 | Project | Type | Platform | Status | Card |
 |---------|------|----------|--------|------|
-| template-site-builder | Studio tool (web delivery kit) | Web | Being retired (decided 2026-11-28, ADR pending) | [card](template-site-builder.md) |
+| template-site-builder | Studio tool (former web delivery kit) | Web | closed (ADR 0002) | [card](template-site-builder.md) |
 | sukhovilova-site | Client site | Web | live | [card](sukhovilova-site.md) |
 | mono-page | Own (personal holding page) | Web | live | [card](mono-page.md) |
 
