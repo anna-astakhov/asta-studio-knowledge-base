@@ -31,7 +31,7 @@ Unless the brief says otherwise:
 
 ## Client review
 
-Until the standalone review tool exists: the client approves each stage on a preview link, and Claude records the approval (what, when, by whom, link) in the project repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+Until the review hub [`asta-review`](../../projects/asta-review.md) is live: the client approves each stage on a preview link, and Claude records the approval (what, when, by whom, link) in the project repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
 
 ## Never suggest
 

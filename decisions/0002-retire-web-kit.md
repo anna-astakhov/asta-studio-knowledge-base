@@ -40,7 +40,11 @@ Option 2.
 - Good: no template to maintain; each client repo is small and readable; studio rules and agents come from the plugins; one way of working for web and iOS.
 - Bad: each site starts with more setup (no generated copy). The form handler and other reusable pieces must be extracted from the archive once, or rewritten.
 - Follow-ups:
-  - Build the standalone review tool (own repo and project card).
+  - Build the standalone review tool (own repo and project card): specified and repo created 2026-11-28, see [`asta-review`](../projects/asta-review.md).
   - Extract the kit's form module into a reusable piece when the first new site needs a form.
   - `asta-studio-web` plugin: rewrite skills that assumed the kit; remove `promote-to-kit`.
   - ~~Archive the `template-site-builder` repository~~ done 2026-11-28.
+
+## Update 2026-11-28
+
+While specifying the review tool, Anna decided the hub **does** include a wireframe builder, but on one universal set of grey wireframe blocks that lives only in the hub (see the [glossary](../constitution/glossary.md#wireframe)). It does not depend on any site's block library, so the reason for not carrying the builder over no longer applies. Details: [`asta-review`](../projects/asta-review.md).
