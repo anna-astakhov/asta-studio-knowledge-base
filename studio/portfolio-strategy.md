@@ -26,7 +26,10 @@ The studio workflow produces most of the case-study material automatically:
 
 `asta-studio-core:case-study` turns these into a draft.
 
-## Open questions
+## Where it is published
 
-- Where the portfolio is published (own site, Behance, Read.cv, other): Not yet documented.
-- Whether client web projects may be shown (client permission): Not yet documented.
+- **annaastakhova.com**, Anna's own site. Today it shows a holding page ([`mono-page`](../projects/mono-page.md)); the main portfolio site is in progress.
+
+## Client work
+
+- A client project is shown **only with the client's permission**. Record the permission (date, what may be shown) in the project card's Portfolio section. Without it, Claude does not draft a case study for that project.

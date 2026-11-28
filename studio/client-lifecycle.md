@@ -32,10 +32,6 @@ flowchart LR
 ## Rules
 
 - **An approval is a contract snapshot.** After a stage is approved, a change is a new revision that needs a new approval, and may be an add-on outside the package. The `asta-studio-web:client-change` skill handles this.
-- Communication with clients happens mostly in messengers. Decisions and approvals must end up in the review module or the repo, never only in chat.
+- Communication with clients happens in Telegram, WhatsApp, Instagram DM, email and calls. Decisions and approvals must end up in the review module or the repo, never only in chat.
 - Pain points to design against: a fuzzy brief (ask early, mark `toConfirm`), endless small edits after approval (revisions and add-ons).
-
-## Open questions
-
-- Warranty period length after launch: Not yet documented.
-- Payment milestones per stage: Not yet documented.
+- Commercial terms (warranty period, payment milestones, support) are agreed per client. Record them in the project card, not here. Claude does not propose or ask about them; focus on the technical and design side.

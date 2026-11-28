@@ -10,6 +10,8 @@ What Anna knows, at which level. See [`README.md`](README.md) for the levels. Fi
 | Git basics (commit, push, pull) | git | new | Claude runs git; explain briefly | 2026-11-28 |
 | Branches and pull requests | git | new | | 2026-11-28 |
 | Spec-driven development (OpenSpec changes) | process | new | | 2026-11-28 |
-| SwiftUI basics | ios | Not yet documented | | |
-| Xcode signing and provisioning | ios | Not yet documented | | |
+| SwiftUI basics | ios | familiar | | 2026-11-28 |
+| Xcode signing and provisioning | ios | new | Explain when the first app goes to a device or TestFlight | 2026-11-28 |
 | Astro and the web kit structure | web | familiar | Built the kit with Claude | 2026-11-28 |
+| Web code (HTML/CSS, React + Vite) | web | familiar | e.g. sukhovilova-site | 2026-11-28 |
+| Deploys and domains (Netlify, DNS, HTTPS) | web | familiar | | 2026-11-28 |

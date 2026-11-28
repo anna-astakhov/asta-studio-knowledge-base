@@ -6,7 +6,7 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 |-------|-------|
 | Type | studio-tool |
 | Platform | web |
-| Status | active (in use for client landings); engineering review open |
+| Status | being retired: Anna decided on 2026-11-28 that the kit is no longer needed; new sites are built with Claude and the studio plugins. ADR and cleanup pending. |
 | Repository | https://github.com/anna-astakhov/template-site-builder (private) |
 | Live | — |
 | Client | — |

@@ -23,7 +23,10 @@ The web kit is [`template-site-builder`](../projects/template-site-builder.md).
 
 Target role: **product design engineer** — a designer who builds and ships the product herself.
 
-## Open questions
+## Prices
 
-- Package prices and what each package includes: Not yet documented.
-- Care / maintenance offer after launch (hosting, updates, warranty period): Not yet documented.
+Kept out of this repo on purpose. Anna sets prices per client; do not ask for them or estimate them in docs.
+
+## Care after launch
+
+No fixed care package. Anna agrees support case by case, depending on the site's functionality and what the client needs. Record what was agreed for a client in that project's card or repo, not here.
