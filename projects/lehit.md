@@ -61,6 +61,7 @@ The full product stays in scope (Anna, 2026-11-28); the order of releases is not
 
 - Release order: which part of the full scope goes to the App Store first. Not yet decided.
 - Moving Lehit into the studio workflow (English `AGENTS.md`, OpenSpec changes per [ADR 0001](../decisions/0001-studio-sdd-setup.md)) or keeping its own `CLAUDE.md` and `docs/flows/`. Not yet decided.
+- Bundle ID: Lehit uses `com.astakhova.lehit2` (App Group `group.com.astakhova.lehit2`). The studio prefix is not decided yet; the recommended value is `com.annaastakhova` (see [`runbooks/new-ios-project.md`](../runbooks/new-ios-project.md)). Remind Anna before the first TestFlight build, since the bundle ID cannot change after the app is created in App Store Connect.
 - Wiktionary CC BY-SA share-alike terms for the bundled dictionary: check before release (from the project's tech map).
 - Public code for the portfolio: the repo is private; whether and when to open it (dictionary data licences). Not yet decided.
 
