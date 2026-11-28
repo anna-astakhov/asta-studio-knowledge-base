@@ -12,7 +12,7 @@ When to use: starting a new iOS app. Skill: `asta-studio-ios:ios-setup` walks th
 ## 2. Create the Xcode project (Anna, 2 minutes)
 
 Xcode → **File** → **New** → **Project…** → **iOS** → **App** → Next:
-- Product Name: the app name; Team: Anna's team; Organization Identifier: Not yet documented (decide once, e.g. a reverse domain).
+- Product Name: the app name; Team: Anna's team; Organization Identifier: not decided yet; Anna decides before the first App Store release (recommended `com.annaastakhova`, from her domain). Until then use it as a working value and remind her before the first TestFlight build.
 - Interface: **SwiftUI**; Language: **Swift**; Storage and tests: as agreed in step 1.
 - Save it in the projects folder, with **Create Git repository on my Mac** ticked.
 

@@ -28,7 +28,7 @@ Taste is **per project**, not a fixed personal style. Every project should look 
 
 ## Layout and density
 
-Not yet documented.
+- Default: **more air**. Spacious sections, fewer elements per screen. A project may be denser when the task needs it; spacing values follow [`rules.md`](rules.md#3-spacing).
 
 ## Motion, sound and haptics
 
@@ -39,7 +39,7 @@ Not yet documented.
 
 ## Copy tone
 
-Not yet documented.
+- Per project, from the brief and the client's brand. No default tone.
 
 ## Avoid
 

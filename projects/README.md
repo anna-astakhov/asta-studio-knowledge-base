@@ -22,4 +22,4 @@ Not registered on purpose (Anna, 2026-11-28: not active): `nhpchk-cakes`, `portf
 
 ## Open questions
 
-- iOS apps already started: Not yet documented (onboarding topic 5).
+- iOS app already started: being moved into a repo (2026-11-28); card follows.
