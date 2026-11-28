@@ -1,6 +1,6 @@
 # 0002: Retire the web kit; new client sites on Astro + Cloudflare; review panel as its own tool
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: proposed
+Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 
@@ -43,4 +43,4 @@ Option 2.
   - Build the standalone review tool (own repo and project card).
   - Extract the kit's form module into a reusable piece when the first new site needs a form.
   - `asta-studio-web` plugin: rewrite skills that assumed the kit; remove `promote-to-kit`.
-  - Archive the `template-site-builder` repository after this ADR is accepted.
+  - ~~Archive the `template-site-builder` repository~~ done 2026-11-28.
