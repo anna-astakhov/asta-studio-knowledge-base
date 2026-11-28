@@ -36,4 +36,4 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 
 ## Open questions
 
-- Default answer for "who keeps hosting after launch" in each package: Not yet documented.
+- Who keeps hosting after launch is agreed per client and recorded on the project card (no default).

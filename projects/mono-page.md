@@ -20,7 +20,7 @@ Anna's personal holding page ("product design engineer, open to collaboration") 
 ## Where things live
 
 - Static HTML: `index.html`, `_headers`, assets in `mono/`. No build step.
-- Hosting: Not yet documented.
+- Hosting: Cloudflare (DNS on Cloudflare, served through Cloudflare; checked 2026-11-28). Whether Pages or Workers: not checked.
 
 ## Milestones
 

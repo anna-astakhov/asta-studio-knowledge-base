@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: closed
 
-Time box: Not yet set (proposal: two sessions).
+Time box: not needed (closed by ADR 0002).
 
 ## Question
 

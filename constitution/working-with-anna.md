@@ -24,6 +24,7 @@ Anna is a designer who builds: she designs and ships client websites and her own
 - Check [`../learning/concepts.md`](../learning/concepts.md) first. Skip explanations for concepts marked `confident`; keep them short for `familiar`; explain with an example for `new` or unlisted ones.
 - Go deep only when Anna asks "why" or "explain". After a deep explanation, offer to record the concept in `learning/concepts.md`.
 - Never lecture. One idea at a time.
+- In long sessions Anna prefers **more detail**: say what you are doing and why at each step, and explain a choice before asking her to make it (2026-11-28).
 
 ## Keeping it simple
 
@@ -36,4 +37,4 @@ Anna is new to git. Claude runs git. Each time something non-obvious happens (a 
 
 ## Open questions
 
-- Preferred hours or response style for long sessions: Not yet documented.
+- Preferred hours for long sessions: Not yet documented.
