@@ -10,3 +10,6 @@ Architecture decision records for choices that affect more than one project. A d
 |-----|-------|--------|------|
 | [0001](0001-studio-sdd-setup.md) | Studio knowledge base + plugin marketplace + OpenSpec | accepted (web-client part superseded by 0002) | 2026-11-28 |
 | [0002](0002-retire-web-kit.md) | Retire the web kit; Astro + Cloudflare; review panel as its own tool | accepted | 2026-11-28 |
+| [0003](0003-ios-minimum-version.md) | iOS apps target iOS 26 as the minimum version | accepted | 2026-11-28 |
+| [0004](0004-ios-app-architecture.md) | iOS app architecture: SwiftUI with @Observable models, logic in a local Swift package | accepted | 2026-11-28 |
+| [0005](0005-ios-persistence.md) | iOS persistence: SwiftData with a CloudKit-compatible schema, local first | accepted | 2026-11-28 |
