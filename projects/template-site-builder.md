@@ -6,7 +6,7 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 |-------|-------|
 | Type | studio-tool |
 | Platform | web |
-| Status | closed: retired on 2026-11-28 ([ADR 0002](../decisions/0002-retire-web-kit.md)); repository to be archived as a read-only reference |
+| Status | closed: retired on 2026-11-28 ([ADR 0002](../decisions/0002-retire-web-kit.md)); repository archived on GitHub (read-only reference) |
 | Repository | https://github.com/anna-astakhov/template-site-builder (private, archived) |
 | Live | — |
 | Client | — |
