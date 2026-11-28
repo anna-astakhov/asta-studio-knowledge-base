@@ -1,6 +1,6 @@
 # Web kit backlog
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: deprecated
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: deprecated
 
 Closed on 2026-11-28: the web kit is retired ([ADR 0002](../decisions/0002-retire-web-kit.md)). Kept for history; add nothing here.
 

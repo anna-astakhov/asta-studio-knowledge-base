@@ -1,6 +1,6 @@
 # Accounts and ownership
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Who owns which account, and how secrets are handled. The rule: **the client owns the client's things from the start**; moving ownership later is slower and riskier.
 

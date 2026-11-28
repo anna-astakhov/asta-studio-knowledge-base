@@ -1,6 +1,6 @@
 # Design rules
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: reviewed
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: reviewed
 
 Anna's hard rules for everything visual: Figma mockups and any UI built in code (web or iOS). Taste and per-project choices are in [`taste.md`](taste.md); these rules apply to every project.
 

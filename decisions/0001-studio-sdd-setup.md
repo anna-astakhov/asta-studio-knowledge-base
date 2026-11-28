@@ -1,6 +1,6 @@
 # 0001: Studio knowledge base + plugin marketplace + OpenSpec
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 

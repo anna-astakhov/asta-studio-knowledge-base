@@ -1,6 +1,6 @@
 # Figma conventions
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: reviewed
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: reviewed
 
 How components and libraries are structured in Anna's Figma files. The step-by-step build and the verified Plugin API recipes are in the `asta-studio-core:figma-components` skill.
 

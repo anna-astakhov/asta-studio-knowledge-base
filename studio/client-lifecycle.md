@@ -1,6 +1,6 @@
 # Client project lifecycle (web)
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 How a client website moves from first message to handoff. Step-by-step: [`../runbooks/new-web-client-project.md`](../runbooks/new-web-client-project.md). Defaults: [`../platforms/web/README.md`](../platforms/web/README.md).
 

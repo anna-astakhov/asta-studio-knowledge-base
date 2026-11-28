@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Rules for AI agents reading or editing this knowledge base. Humans: see `README.md`.
 

@@ -1,6 +1,6 @@
 # Design pipelines
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Two ways a design reaches code. Both produce the same output, so everything after them is shared. First written for the former web kit (its ADR-0013); the pipelines are not automated yet.
 

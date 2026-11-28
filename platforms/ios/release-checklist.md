@@ -1,6 +1,6 @@
 # iOS release checklist
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Checks before TestFlight and before App Store submission. Apple's requirements change; before each submission, confirm the current rules in App Store Connect Help and the App Review Guidelines on developer.apple.com, and update this list when something differs.
 

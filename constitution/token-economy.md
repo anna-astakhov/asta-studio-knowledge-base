@@ -1,6 +1,6 @@
 # Token economy
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Anna works on a Claude Pro plan. These habits keep sessions fast and within limits without lowering quality.
 

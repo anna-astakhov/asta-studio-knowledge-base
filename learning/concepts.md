@@ -1,6 +1,6 @@
 # Concepts
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 What Anna knows, at which level. See [`README.md`](README.md) for the levels. Filled during onboarding and updated as she learns.
 

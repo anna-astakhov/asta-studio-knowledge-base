@@ -1,6 +1,6 @@
 # Web
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Client websites. Each site is its own repo, built with Claude through the studio workflow ([ADR 0002](../../decisions/0002-retire-web-kit.md)). The former web kit [`template-site-builder`](../../projects/template-site-builder.md) is retired and kept only as a reference to borrow code from.
 

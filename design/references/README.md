@@ -1,6 +1,6 @@
 # Reference library
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 References worth reusing across projects. One file per topic (`onboarding.md`, `paywalls.md`, `landing-heroes.md`, `settings-screens.md`). Project-only references stay in that project's `direction.md`.
 

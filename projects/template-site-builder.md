@@ -1,6 +1,6 @@
 # template-site-builder
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 | Field | Value |
 |-------|-------|

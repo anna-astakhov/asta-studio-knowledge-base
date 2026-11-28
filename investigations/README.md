@@ -1,6 +1,6 @@
 # Investigations
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Time-boxed work to answer a question before committing to a decision or a change. One file per investigation: `YYYY-MM-short-name.md`. Facts that survive move to the proper doc (platform page, ADR, project card) and are linked, not copied.
 
@@ -9,7 +9,7 @@ Time-boxed work to answer a question before committing to a decision or a change
 ```markdown
 # <short name>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: open | concluded
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: open | concluded
 
 Time box: ...
 

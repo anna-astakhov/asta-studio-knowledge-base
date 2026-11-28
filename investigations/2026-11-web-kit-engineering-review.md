@@ -1,6 +1,6 @@
 # Web kit engineering review
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: closed
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: closed
 
 Time box: not needed (closed by ADR 0002).
 

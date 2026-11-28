@@ -1,6 +1,6 @@
 # <repo-name>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: draft
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: draft
 
 | Field | Value |
 |-------|-------|

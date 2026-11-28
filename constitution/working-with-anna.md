@@ -1,6 +1,6 @@
 # Working with Anna
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Anna is a designer who builds: she designs and ships client websites and her own iOS apps with Claude. She knows the basic concepts well and wants to understand the reasons behind each step, not to follow blindly.
 

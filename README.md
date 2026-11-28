@@ -1,6 +1,6 @@
 # asta-studio-knowledge-base
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Studio knowledge base for ASTA Studio: the facts, rules and decisions that apply across all of Anna's work — client websites and iOS apps.
 
@@ -64,7 +64,7 @@ This repo is the "what" of the studio's spec-driven workflow. A separate repo, [
 ## Conventions
 
 - Markdown only, English only. Concise, no filler.
-- Every doc starts with `Owner: <name> | Last reviewed: <YYYY-MM-DD> | Status: draft | reviewed | deprecated`.
+- Every doc starts with `Owner: Anna Astakhova | Last reviewed: <YYYY-MM-DD> | Status: draft | reviewed | deprecated`.
 - Unknown facts: write `Not yet documented` and add an open question. Never guess.
 - One fact, one place. Link rather than duplicate. Use relative links.
 - File and folder names: lowercase kebab-case. Templates start with `_`.

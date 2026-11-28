@@ -1,6 +1,6 @@
 # Web launch checklist
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Studio-level checks for any public website, whatever it is built with. Project-specific steps (exact menu paths for its hosting) live in the project repo.
 

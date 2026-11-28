@@ -1,6 +1,6 @@
 # 0002: Retire the web kit; new client sites on Astro + Cloudflare; review panel as its own tool
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 

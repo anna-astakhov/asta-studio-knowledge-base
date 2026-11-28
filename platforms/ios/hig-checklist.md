@@ -1,6 +1,6 @@
 # iOS design checklist
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Checks for every new or changed screen, based on Apple's Human Interface Guidelines. Used by the `design-critic` agent and by `asta-studio-ios:ios-preview`. When in doubt, the current HIG on developer.apple.com wins over this list.
 

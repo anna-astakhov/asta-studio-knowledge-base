@@ -1,6 +1,6 @@
 # Runbooks
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Step-by-step procedures that touch accounts or more than one repo. Steps marked **Anna** need her accounts or her decision; everything else Claude can do. Skills point here instead of repeating the steps.
 
@@ -16,7 +16,7 @@ Step-by-step procedures that touch accounts or more than one repo. Steps marked 
 ```markdown
 # <title>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: draft
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: draft
 
 When to use: ...
 

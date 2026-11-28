@@ -1,6 +1,6 @@
 # New iOS project
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 When to use: starting a new iOS app. Skill: `asta-studio-ios:ios-setup` walks through these steps.
 

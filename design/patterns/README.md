@@ -1,6 +1,6 @@
 # UX patterns
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Reusable patterns the studio has used and would use again. One file per pattern: `<pattern>.md`. Add a pattern after it worked in a real project, not before.
 
@@ -9,7 +9,7 @@ Reusable patterns the studio has used and would use again. One file per pattern:
 ```markdown
 # <pattern name>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: draft
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: draft
 
 ## Problem
 What the user needs at this moment.

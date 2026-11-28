@@ -1,6 +1,6 @@
 # iOS
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Native iOS apps built as portfolio projects (see [`../../studio/portfolio-strategy.md`](../../studio/portfolio-strategy.md)).
 

@@ -1,6 +1,6 @@
 # Glossary
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: reviewed
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: reviewed
 
 Studio terms with the exact meaning Anna uses. When a term here appears in a request, a spec or a skill, use this meaning. Anna may use the Ukrainian or slang form; both mean the same thing. Add a term only after Anna agrees on its definition.
 

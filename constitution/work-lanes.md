@@ -1,6 +1,6 @@
 # Work lanes
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Pick the lightest lane that fits. When in doubt, ask one question instead of starting a heavy process. The `asta-studio-core:start` skill applies this table.
 

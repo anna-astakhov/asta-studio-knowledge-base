@@ -1,6 +1,6 @@
 # Feedback
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Ideas to improve the studio's tools, collected while working and reviewed now and then.
 

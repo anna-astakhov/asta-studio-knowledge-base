@@ -1,6 +1,6 @@
 # New web client project
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 When to use: a client agreed to a website. Defaults (stack, hosting, what every site gets) are in [`../platforms/web/README.md`](../platforms/web/README.md).
 

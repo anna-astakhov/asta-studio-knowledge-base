@@ -1,6 +1,6 @@
 # 0003: iOS apps target iOS 26 as the minimum version
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 

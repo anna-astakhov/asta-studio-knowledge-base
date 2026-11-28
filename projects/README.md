@@ -1,6 +1,6 @@
 # Project registry
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Every project gets a one-page card: `<repo-name>.md`, created from [`_template.md`](_template.md). The card holds only what the studio needs across projects; everything else lives in the project repo.
 

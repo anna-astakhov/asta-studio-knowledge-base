@@ -1,6 +1,6 @@
 # 0005: iOS persistence: SwiftData with a CloudKit-compatible schema, local first
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 

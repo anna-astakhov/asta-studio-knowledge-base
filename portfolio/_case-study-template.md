@@ -1,6 +1,6 @@
 # <Product name>: <one-line outcome>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: draft
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: draft
 
 Role: product design engineer (research, design, iOS development, release) | Timeline: ... | Platform: iOS
 

@@ -1,6 +1,6 @@
 # Taste
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Anna's design preferences, so explorations start close to what she likes and do not repeat rejected ideas. Filled during onboarding (`asta-studio-core:onboard`) and updated after each `direction.md` that reveals a preference.
 

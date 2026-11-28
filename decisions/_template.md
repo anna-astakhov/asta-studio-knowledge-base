@@ -1,6 +1,6 @@
 # NNNN: <title>
 
-Owner: Anna | Last reviewed: YYYY-MM-DD | Status: proposed | accepted | superseded by NNNN | deprecated
+Owner: Anna Astakhova | Last reviewed: YYYY-MM-DD | Status: proposed | accepted | superseded by NNNN | deprecated
 
 Date: YYYY-MM-DD
 

@@ -1,6 +1,6 @@
 # Constitution
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Cross-cutting rules for every ASTA Studio project. A project repo may add its own rules in its `AGENTS.md`; they must not contradict these.
 

@@ -1,6 +1,6 @@
 # Client handoff
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 When to use: a client site is live and passed the launch check. Agree with the client **before the release** what they keep and what Anna keeps (hosting and care by Anna, or a full transfer).
 

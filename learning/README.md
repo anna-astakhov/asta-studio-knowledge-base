@@ -1,6 +1,6 @@
 # Learning
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Anna wants to understand the reasons behind each step. This folder tells Claude what she already knows, so explanations are neither repeated nor skipped.
 

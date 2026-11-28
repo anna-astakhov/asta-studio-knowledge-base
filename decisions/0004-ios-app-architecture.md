@@ -1,6 +1,6 @@
 # 0004: iOS app architecture: SwiftUI with @Observable models, logic in a local Swift package
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: accepted
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: accepted
 
 Date: 2026-11-28
 

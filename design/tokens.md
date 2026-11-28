@@ -1,6 +1,6 @@
 # Design tokens
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 Tokens are the single source of truth for colour, spacing, radii, type and motion. The model is the same on every platform; the file formats differ. The former web kit's setup (Figma Variables → DTCG files → CSS, in its `docs/tokens.md` and `packages/tokens/`) is the reference for web.
 

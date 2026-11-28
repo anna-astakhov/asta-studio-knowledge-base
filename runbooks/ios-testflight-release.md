@@ -1,6 +1,6 @@
 # iOS TestFlight and App Store release
 
-Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 When to use: sending a build to testers or to App Review. Skill: `asta-studio-ios:ios-release`. Checklist: [`../platforms/ios/release-checklist.md`](../platforms/ios/release-checklist.md).
 
