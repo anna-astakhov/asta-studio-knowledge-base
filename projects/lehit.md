@@ -31,9 +31,26 @@ The full product stays in scope (Anna, 2026-11-28); the order of releases is not
 
 - Base: **Lehit 2**, the latest iteration, on `main` (commit `2c2703e`). It uses native iOS controls with the iOS 26 glass (system tab bar, navigation, sheets, menus, SF Symbols); only the card, pack and deck are custom 3D objects.
 - Builds with Xcode 27.2 for the iPhone simulator; runs on Anna's iPhone with a free Apple ID.
-- Size: about 195 Swift files and 23k lines, 27 test files, 96 commits.
+- Size: about 195 Swift files and 23k lines, 28 test files, about 100 commits.
 - Minimum iOS 26 ([ADR 0003](../decisions/0003-ios-minimum-version.md)); SwiftUI with `@Observable` and a shared Swift package `VocabKit` for logic ([ADR 0004](../decisions/0004-ios-app-architecture.md)); SwiftData with a CloudKit-compatible schema, local store for now ([ADR 0005](../decisions/0005-ios-persistence.md)).
-- Waiting for the Apple Developer Program: App Group (share sheet saving words), CloudKit sync, TestFlight.
+- Waiting for the Apple Developer Program: App Group (share sheet saving words), CloudKit sync, Sign in with Apple, TestFlight.
+- Checks: `tools/check.sh --changed` runs only the UI states a change can break (from `tools/screen-map.txt`); the full check of `main` runs every night at 03:00 on Anna's Mac (`tools/nightly.sh`). Full check on 2026-11-28: 283 core tests and all 79 screen states green in about 17 minutes.
+
+## App Store readiness (2026-11-28)
+
+Done:
+
+- Security review: no secrets; HTTPS only; parameterised SQL; no logging of user data; debug panel and launch arguments absent from Release builds.
+- Privacy manifests for the app and both extensions (nothing collected or tracked); `ITSAppUsesNonExemptEncryption = NO`.
+- Size limits on everything from outside (shared `.lehit` files, imports, Safari captures, Openverse downloads): `InputLimits` in `VocabKit`.
+
+Still open:
+
+- App icon (Anna draws it).
+- **Sign-in:** the button is a stub that only marks you signed in. It stays until Anna joins the Apple Developer Program; then the real Sign in with Apple goes in (Apple's button, Apple ID check on launch, account deletion in the app). Whether token revocation gets a small server is decided then, as a new ADR (Anna, 2026-11-28). The stub must not go to App Review.
+- App Group for the extensions on a real device (needs the membership).
+- Bundle ID and the name "Lehit 2" (see the open question below).
+- Age rating (secret cards use mild profanity), privacy policy URL, Wiktionary share-alike check.
 
 ## Where things live
 
