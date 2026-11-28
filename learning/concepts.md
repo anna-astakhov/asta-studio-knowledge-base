@@ -1,0 +1,15 @@
+# Concepts
+
+Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+
+What Anna knows, at which level. See [`README.md`](README.md) for the levels. Filled during onboarding and updated as she learns.
+
+| Concept | Area | Level | Notes | Updated |
+|---------|------|-------|-------|---------|
+| Design tokens (primitive / semantic / component) | design | confident | Built the token pipeline in the web kit | 2026-11-28 |
+| Git basics (commit, push, pull) | git | new | Claude runs git; explain briefly | 2026-11-28 |
+| Branches and pull requests | git | new | | 2026-11-28 |
+| Spec-driven development (OpenSpec changes) | process | new | | 2026-11-28 |
+| SwiftUI basics | ios | Not yet documented | | |
+| Xcode signing and provisioning | ios | Not yet documented | | |
+| Astro and the web kit structure | web | familiar | Built the kit with Claude | 2026-11-28 |

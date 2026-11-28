@@ -1,0 +1,33 @@
+# Conventions
+
+Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+
+## Naming
+
+- Repositories: lowercase kebab-case. Studio repos start with `asta-studio-`. Client web repos: short client slug plus type, e.g. `acme-landing`. iOS apps: the app name, e.g. `tiny-habits-ios`.
+- Files and folders: lowercase kebab-case. Templates start with `_`.
+
+## Git and GitHub
+
+- Code repos: work on a branch, open a pull request, merge when checks are green. `main` is always deployable.
+- This KB: small fact fixes may go straight to `main`; new docs and decisions go through a pull request.
+- Commits: [Conventional Commits](https://www.conventionalcommits.org/) with lowercase subjects: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
+- Never commit secrets or `.env` files. Never force-push `main`.
+- Releases are git tags with semantic versions: `v1.0.0`, `v1.0.1` for fixes, `v1.1.0` for new features.
+
+## Versions
+
+- Plugins in `asta-studio-ai-plugins` use semantic versions. Any change that should reach Anna's machine bumps the version in `plugin.json` and the marketplace entry.
+- iOS apps: marketing version `1.2.0`, build number increases with every upload.
+
+## Documentation
+
+- English. Short sentences, paths in backticks, exact menu paths for UI steps.
+- Doc header on every KB doc: `Owner | Last reviewed | Status`.
+- Each project repo has `README.md` (for people) and `AGENTS.md` (for agents; `CLAUDE.md` points to it).
+- Decisions: ADRs in MADR style, never edited after acceptance; supersede with a new one.
+
+## Specs
+
+- OpenSpec with the studio schema `asta-studio` (proposal → direction → specs → design → tasks).
+- Requirements use SHALL/MUST and scenarios use WHEN/THEN, in English.
