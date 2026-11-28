@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-Tokens are the single source of truth for colour, spacing, radii, type and motion. The model is the same on every platform; the file formats differ. The web kit's exact setup (Figma Variables → DTCG files → CSS) is in its `docs/tokens.md`.
+Tokens are the single source of truth for colour, spacing, radii, type and motion. The model is the same on every platform; the file formats differ. The former web kit's setup (Figma Variables → DTCG files → CSS, in its `docs/tokens.md` and `packages/tokens/`) is the reference for web.
 
 ## Three layers
 
@@ -16,13 +16,13 @@ Components never reference primitives, raw hex values or raw sizes. A rebrand ch
 
 ## Modes
 
-Light and dark on every platform. The web kit also has a greyscale **wireframe** mode for structure reviews.
+Light and dark on every platform.
 
 ## Per platform
 
 | Platform | Source | Output |
 |----------|--------|--------|
-| Web (kit) | Figma Variables, DTCG 2025.10 JSON | CSS custom properties, Tailwind v4 theme |
+| Web | Figma Variables, DTCG 2025.10 JSON (as in the former kit) | CSS custom properties |
 | iOS | Not yet documented | Asset catalog colours with light/dark variants, a `Color`/`Font` extension per semantic token |
 
 ## Rules

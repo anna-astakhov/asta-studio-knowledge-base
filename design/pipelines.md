@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-Two ways a design reaches code. Both produce the same output, so everything after them is shared. Source: the web kit's ADR-0013 (status: proposed; the pipelines are not automated yet).
+Two ways a design reaches code. Both produce the same output, so everything after them is shared. First written for the former web kit (its ADR-0013); the pipelines are not automated yet.
 
 ## A — Figma round-trip
 
@@ -16,7 +16,7 @@ Anna sets colours, typography and the general style, then sends screenshots of b
 
 1. **Brand = tokens.** Project tokens replace the defaults; components use semantic tokens only. See [`tokens.md`](tokens.md).
 2. **A decision per section or screen:** reuse a library component as is, add a variant, or build a custom one.
-3. **Promotion:** after a project, generic variants move back into the kit or the shared library, so the next project starts with more. Track candidates in [`../feedback/kit-backlog.md`](../feedback/kit-backlog.md).
+3. **Reuse:** after a project, a piece worth reusing (a section, a form handler) is noted via `asta-studio-core:reflect`, so the next project starts with more.
 
 ## Rules Anna set
 

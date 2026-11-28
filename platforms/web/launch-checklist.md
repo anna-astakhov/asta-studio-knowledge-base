@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-Studio-level checks for any public website, whatever it is built with. The web kit's runbook (`docs/new-project.md`, section 9) has the kit-specific version with exact menu paths; use both.
+Studio-level checks for any public website, whatever it is built with. Project-specific steps (exact menu paths for its hosting) live in the project repo.
 
 On the live domain, on desktop and on a phone:
 
@@ -39,4 +39,4 @@ On the live domain, on desktop and on a phone:
 ## After launch
 
 - [ ] Optional: Google Search Console property verified and sitemap submitted.
-- [ ] Release tag, date and approved setup revision recorded on the project card.
+- [ ] Release tag, date and where the approvals are recorded noted on the project card.

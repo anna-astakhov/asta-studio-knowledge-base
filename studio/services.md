@@ -6,12 +6,12 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
 | Line | What the client gets | Platform | Status |
 |------|----------------------|----------|--------|
-| **Landing** | One-page site with form, analytics, legal pages, client review flow | Web kit, `landing` preset | Paid client work, main income |
-| **Business site** | Site with admin/CMS so the client edits content | Web kit, `business` preset | Reserved in the kit; CMS approach not decided |
-| **Shopify store** | Store with a custom-designed theme | Web kit, `shopify` preset (Liquid theme) | Reserved in the kit |
-| WordPress site | Occasional, on request | Not in the kit | Rare |
+| **Landing** | One-page site with form, analytics, legal pages, client approvals | Astro on Cloudflare ([web defaults](../platforms/web/README.md)) | Paid client work, main income |
+| **Business site** | Site with admin/CMS so the client edits content | Astro + a CMS | CMS approach not decided |
+| **Shopify store** | Store with a custom-designed theme | Shopify (Liquid theme) | No studio defaults yet |
+| WordPress site | Occasional, on request | WordPress | Rare |
 
-The web kit is [`template-site-builder`](../projects/template-site-builder.md).
+The former web kit [`template-site-builder`](../projects/template-site-builder.md) is retired ([ADR 0002](../decisions/0002-retire-web-kit.md)).
 
 ## Own products (iOS)
 
