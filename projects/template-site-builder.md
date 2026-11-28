@@ -6,8 +6,8 @@ Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 |-------|-------|
 | Type | studio-tool |
 | Platform | web |
-| Status | being retired: Anna decided on 2026-11-28 that the kit is no longer needed; new sites are built with Claude and the studio plugins. ADR and cleanup pending. |
-| Repository | https://github.com/anna-astakhov/template-site-builder (private) |
+| Status | closed: retired on 2026-11-28 ([ADR 0002](../decisions/0002-retire-web-kit.md)); repository to be archived as a read-only reference |
+| Repository | https://github.com/anna-astakhov/template-site-builder (private, archived) |
 | Live | — |
 | Client | — |
 | Package | Produces landing, business and Shopify projects |
@@ -30,6 +30,19 @@ All in the kit repository:
 - Working: landings end to end (Project panel, moodboard, wireframe builder, comments, approval → PR, form, analytics + consent, legal pages, preview and production deploys, CI with Lighthouse and E2E).
 - Not built: business admin/CMS, Shopify theme beyond a skeleton, brand generator, design pipeline automation, "draft from Claude" GitHub Action.
 - Next planned: an end-to-end pilot on a real client copy.
+
+## Worth borrowing from the archive
+
+- Review panel (`apps/site/src/features/review/`, ADR-0003): becomes its own studio tool.
+- Form module (ADR-0005): Telegram, email (Resend), Google Sheets with Turnstile.
+- Consent banner and analytics (ADR-0004), legal pages (ADR-0012), AI-search visibility (ADR-0017), quote calculator (ADR-0018).
+- Token pipeline (`packages/tokens/`, `docs/tokens.md`).
+
+## Milestones
+
+| Date | Milestone | Record (approval revision, release tag, version) |
+|------|-----------|--------------------------------------------------|
+| 2026-11-28 | Retired; studio rules and generic agents already live in the KB and plugins | [ADR 0002](../decisions/0002-retire-web-kit.md) |
 
 ## Lessons for the studio
 

@@ -9,8 +9,8 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 | Account | Owner | Anna's access | Notes |
 |---------|-------|---------------|-------|
 | Domain registrar | Client | None, or temporary | Client changes nameservers when asked |
-| DNS zone (Cloudflare) | Anna's Cloudflare account, unless transferred | Owner | Agree before release who keeps hosting |
-| Production hosting (Cloudflare Workers) | As above | Owner | |
+| DNS zone (Cloudflare by default) | Anna's Cloudflare account, unless transferred | Owner | Agree before release who keeps hosting |
+| Production hosting (Cloudflare by default, Netlify as an exception) | As above | Owner | |
 | GitHub repository | Anna, until transferred | Owner | Transfer via Settings → General → Danger Zone → Transfer ownership |
 | GA4 property | Client | Administrator | Add the client as Administrator |
 | Lead inbox / Google Sheet | Client | Shared | |
@@ -20,7 +20,7 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 
 | Account | Owner | Notes |
 |---------|-------|-------|
-| Apple Developer Program | Anna | Account Holder: Not yet documented |
+| Apple Developer Program | Anna | Not enrolled yet; see [`../ios/README.md`](../ios/README.md#accounts) |
 | App Store Connect apps | Anna | |
 | GitHub repositories | Anna | Public for portfolio, or a public mirror |
 
@@ -32,7 +32,7 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 
 - Anna adds secrets herself (GitHub Actions secrets, `.dev.vars`, Xcode configuration). Never paste them into chat.
 - Never commit secrets or `.env` files. Example files (`.dev.vars.example`) hold names only.
-- Editing a token's permissions is preferred over rolling it when other things depend on its value (the web kit's owner links do).
+- Editing a token's permissions is preferred over rolling it when other things depend on its value (the former kit's review links did).
 
 ## Open questions
 

@@ -2,7 +2,7 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-Studio knowledge base for ASTA Studio: the facts, rules and decisions that apply across all of Anna's work — client websites, iOS apps and the web delivery kit.
+Studio knowledge base for ASTA Studio: the facts, rules and decisions that apply across all of Anna's work — client websites and iOS apps.
 
 ## Purpose
 
@@ -20,7 +20,7 @@ This repo is the "what" of the studio's spec-driven workflow. A separate repo, [
 - Time-boxed questions and their findings (`investigations/`).
 - What Anna has learned, so explanations adapt (`learning/`).
 - Case studies for the product portfolio (`portfolio/`).
-- Ideas to improve skills and the web kit (`feedback/`).
+- Ideas to improve skills and tools (`feedback/`).
 
 ## What does not belong here
 
@@ -39,7 +39,7 @@ This repo is the "what" of the studio's spec-driven workflow. A separate repo, [
 ├── studio/                   services, client lifecycle, portfolio strategy
 ├── design/                   taste, pipelines, tokens, references/, patterns/
 ├── platforms/
-│   ├── web/                  the web kit, launch checklist
+│   ├── web/                  web defaults, launch checklist
 │   ├── ios/                  SwiftUI stack, HIG checklist, release checklist
 │   └── shared/               accounts and ownership
 ├── runbooks/                 new web client project, client handoff, new iOS project, TestFlight
@@ -48,7 +48,7 @@ This repo is the "what" of the studio's spec-driven workflow. A separate repo, [
 ├── investigations/           time-boxed questions and findings
 ├── learning/                 concepts Anna knows, at which level
 ├── portfolio/                case studies
-└── feedback/                 skill backlog, web kit backlog
+└── feedback/                 skill backlog, closed web kit backlog
 ```
 
 ## How to use it

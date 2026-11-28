@@ -2,28 +2,45 @@
 
 Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
 
-Client websites are built from the web delivery kit, [`template-site-builder`](../../projects/template-site-builder.md). The kit's own docs (`docs/status.md`, `docs/new-project.md`, `docs/adr/`) are the source of truth for how the kit works; this page only summarises it for studio-level decisions.
+Client websites. Each site is its own repo, built with Claude through the studio workflow ([ADR 0002](../../decisions/0002-retire-web-kit.md)). The former web kit [`template-site-builder`](../../projects/template-site-builder.md) is retired and kept only as a reference to borrow code from.
 
-## Current kit (as of 2026-11-10, per the kit's status doc)
+## Defaults
 
-| Area | Choice |
-|------|--------|
-| Framework | Astro 7, TypeScript strict, Tailwind v4 |
-| Hosting | Cloudflare Workers (Netlify optional) |
-| Presets | `landing` (working), `business` (admin/CMS deferred), `shopify` (skeleton) |
-| Client review | Built into each site at `/review`: moodboard, wireframe builder, pin comments, approvals; never in production builds |
-| Form | Telegram, email (Resend), Google Sheets; Turnstile anti-spam |
-| Analytics | Cloudflare Web Analytics and/or GA4 behind an own Consent Mode v2 banner |
-| Releases | Preview on every push to `main`; production on a `v*` tag |
+A project may deviate; write the reason in the project repo.
 
-## Status
+| Area | Default | Notes |
+|------|---------|-------|
+| Framework | Astro, TypeScript strict | Static HTML output, good for SEO |
+| Hosting | Cloudflare (Workers with static assets) | Netlify allowed as an exception (e.g. `sukhovilova-site`, or a client's request) |
+| Previews | A preview URL per branch or pull request | The client approves on a preview link |
+| Specs | OpenSpec changes in the client repo (`asta-studio` schema) | Same as iOS apps |
+| Fonts | See [`../../design/taste.md`](../../design/taste.md#typography) | Inter Tight unless chosen otherwise |
 
-Anna considers the kit's engineering foundation weak and wants it reviewed with the new workflow before it grows further. See [`../../investigations/2026-11-web-kit-engineering-review.md`](../../investigations/2026-11-web-kit-engineering-review.md). Until that review concludes, client projects keep using the kit as it is.
+## What every site gets
+
+Unless the brief says otherwise:
+
+- **Contact form** to Telegram, email or Google Sheets (any combination), with Cloudflare Turnstile against spam. The kit's form module is the reference implementation; extract it once into a reusable piece when the first new site needs a form.
+- **Analytics** behind an own consent banner (Consent Mode v2): rejecting loads no analytics.
+- **Legal pages:** privacy policy and imprint with the real operator.
+- **SEO basics:** titles, descriptions, social preview image, `robots.txt`, sitemap, favicon.
+- **AI-search visibility:** JSON-LD and `/llms.txt`.
+- **Security headers:** CSP and the usual headers in `public/_headers` (works on Cloudflare and Netlify).
+- **Quality bar:** Lighthouse (mobile) performance ≥ 90, accessibility ≥ 95, best practices ≥ 90; the rules in [`../../design/rules.md`](../../design/rules.md).
+- **Unverifiable facts** (prices, numbers, testimonials) are marked `toConfirm`, never invented.
+
+## Client review
+
+Until the standalone review tool exists: the client approves each stage on a preview link, and Claude records the approval (what, when, by whom, link) in the project repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+
+## Never suggest
+
+Framer, Vercel, or a fixed section order for landings.
 
 ## Other platforms
 
-- **Shopify:** stores get a custom-designed theme. The kit's `shopify` preset is a skeleton.
-- **WordPress:** rare, on request, outside the kit. No studio defaults yet.
+- **Shopify:** stores get a custom-designed theme. No studio defaults yet.
+- **WordPress:** rare, on request. No studio defaults yet.
 
 ## Checklists
 
@@ -31,4 +48,5 @@ Anna considers the kit's engineering foundation weak and wants it reviewed with 
 
 ## Open questions
 
-- Admin/CMS approach for the `business` preset (kit ADR-0009 lists the options): Not yet decided.
+- Admin/CMS approach for business sites (the kit's ADR-0009 lists the options): Not yet decided.
+- Where the reusable form handler lives (a small repo, or copied per project): decide with the first new site that needs a form.

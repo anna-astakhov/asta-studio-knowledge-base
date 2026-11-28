@@ -26,4 +26,4 @@ Link to the resulting ADR, change, doc update, or "no action".
 
 | Investigation | Question | Status |
 |---------------|----------|--------|
-| [2026-11-web-kit-engineering-review](2026-11-web-kit-engineering-review.md) | What in the web kit to keep, simplify or rebuild | open |
+| [2026-11-web-kit-engineering-review](2026-11-web-kit-engineering-review.md) | What in the web kit to keep, simplify or rebuild | closed: kit retired (ADR 0002) |
