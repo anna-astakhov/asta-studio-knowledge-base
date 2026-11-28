@@ -35,7 +35,7 @@ This repo is the "what" of the studio's spec-driven workflow. A separate repo, [
 .
 ├── README.md
 ├── AGENTS.md                 rules for AI agents (CLAUDE.md points here)
-├── constitution/             working with Anna, principles, conventions, work lanes, token economy
+├── constitution/             working with Anna, glossary, principles, conventions, work lanes, token economy
 ├── studio/                   services, client lifecycle, portfolio strategy
 ├── design/                   taste, pipelines, tokens, references/, patterns/
 ├── platforms/

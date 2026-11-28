@@ -8,7 +8,7 @@ How a client website moves from first message to handoff. Step-by-step: [`../run
 flowchart LR
     A[Lead] --> B[Brief]
     B -->|approval| C[Moodboard]
-    C -->|approval| D[Structure]
+    C -->|approval| D[Wireframe]
     D -->|approval| E[Design]
     E --> F[Build]
     F --> G[Release]
@@ -21,8 +21,8 @@ flowchart LR
 |-------|--------|-------------------|----------------------|
 | Lead | Who, what, deadline, budget, which package | No | Project card in [`../projects/`](../projects/README.md) |
 | Brief | Brief, scope, open `toConfirm` items | Anna approves | `docs/brief.md` in the client repo |
-| Moodboard | Visual direction | Yes | Approval record in the repo; `direction.md` of the OpenSpec change |
-| Structure | Page sections and their order | Yes | Approval record; the change's specs |
+| Moodboard | One approved visual direction ([glossary](../constitution/glossary.md#moodboard)) | Yes | Approval record in the repo; `direction.md` of the OpenSpec change |
+| Wireframe | Pages, blocks, their order and near-final text ([glossary](../constitution/glossary.md#wireframe)) | Yes | Approval record; the change's specs |
 | Design | Brand tokens and per-section design | Anna decides; client sees the preview | `design/` folder in the client repo |
 | Build | The site on the preview URL | Client reviews the preview | Pull requests |
 | Release | Production on the client's domain | Anna | Release tag `v1.0.0` |

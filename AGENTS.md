@@ -8,6 +8,7 @@ Rules for AI agents reading or editing this knowledge base. Humans: see `README.
 
 - This repo holds facts, not code. `README.md` has the layout and conventions.
 - It is the source of truth for studio rules, design taste, platform defaults and the project registry. If a doc is wrong, say so and fix it; never silently contradict it.
+- Studio terms (moodboard, wireframe and others) mean exactly what [`constitution/glossary.md`](constitution/glossary.md) says. If Anna uses a term in another sense, ask and update the glossary with her.
 - Never guess. Write `Not yet documented` and add an open question.
 - One fact, one place. Project-specific facts live in the project repo; link to them.
 - No secrets, tokens, passwords or client personal data.
