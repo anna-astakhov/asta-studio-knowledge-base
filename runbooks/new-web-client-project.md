@@ -23,7 +23,7 @@ When to use: a client agreed to a website. Defaults (stack, hosting, what every 
 
 ## 4. Client stages
 
-- Moodboard → structure → design → build, each approved by the client on a preview link and recorded in the repo. See [`../studio/client-lifecycle.md`](../studio/client-lifecycle.md).
+- Moodboard → wireframe → design → build, each approved by the client on a preview link and recorded in the repo. See [`../studio/client-lifecycle.md`](../studio/client-lifecycle.md).
 - Visible work goes through OpenSpec changes: `asta-studio-core:explore` → `spec` → `build` → `finish`.
 - A change after an approval: `asta-studio-web:client-change`.
 
