@@ -1,0 +1,11 @@
+# Skill backlog
+
+Owner: Anna | Last reviewed: 2026-11-28 | Status: draft
+
+| # | Date | Idea | Why (evidence) | Plugin | Status |
+|---|------|------|----------------|--------|--------|
+| 1 | 2026-11-28 | Move the web kit's generic subagents into `asta-studio-core` and remove the copies from the kit | Copies cannot be updated in client repos | core | done in plugins 0.1.0; kit cleanup pending |
+| 2 | 2026-11-28 | Figma MCP for pipeline A | Pipeline A is the most common for web design | web | open |
+| 3 | 2026-11-28 | Evals for the most used skills (`spec`, `explore`, `ios-preview`) | Measure whether skills help, not just add steps | core | open |
+
+Statuses: `open`, `planned`, `done`, `dropped`.
