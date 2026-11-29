@@ -38,6 +38,11 @@ Safety: a runner runs the repo's code on this Mac. Attach it only to Anna's **pr
 
 Open or update a pull request; its **Checks** tab shows the `checks` workflow running on `anna-mac`. If it stays "Queued", the runner is offline: in the runner folder run `./svc.sh status`.
 
+## Things that differ under the runner
+
+- The runner is a service: its `TMPDIR` is not the one a terminal has. A lock that keeps UI test runs from sharing one simulator must live in the user's own temp folder, `$(getconf DARWIN_USER_TEMP_DIR)`, not in `$TMPDIR` (Lehit, 2026-11-30: a CI run and a local run ran UI tests on one simulator at once).
+- A UI run from CI and one from a chat compete for memory; with swap nearly full both slow down and time out. Let the pull request's check be the one that runs, and stop a local duplicate.
+
 ## Remove a runner
 
 In its folder: `./svc.sh stop`, `./svc.sh uninstall`, then `./config.sh remove --token <token>` with the token from the repo's **Runners** page (… → **Remove**).
