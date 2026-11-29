@@ -1,11 +1,16 @@
 # Conventions
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
 
 ## Naming
 
 - Repositories: lowercase kebab-case. Studio repos start with `asta-studio-`. Client web repos: short client slug plus type, e.g. `acme-landing`. iOS apps: the app name, e.g. `tiny-habits-ios`.
 - Files and folders: lowercase kebab-case. Templates start with `_`.
+
+## Local folders
+
+- Every project lives in `/Users/ann/Documents/Projects/<repo>` on Anna's Mac, one clone per repository (Anna, 2026-11-29). Claude works in that same clone, so Anna's IDE and `git status` show the branch Claude is on. No second clones elsewhere (for example in `PycharmProjects`).
+- Extra git worktrees for parallel work sit next to it: `/Users/ann/Documents/Projects/<repo>-<name>`.
 
 ## Git and GitHub
 

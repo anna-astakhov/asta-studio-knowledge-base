@@ -14,7 +14,7 @@ When to use: starting a new iOS app. Skill: `asta-studio-ios:ios-setup` walks th
 Xcode → **File** → **New** → **Project…** → **iOS** → **App** → Next:
 - Product Name: the app name; Team: Anna's team; Organization Identifier: not decided yet; Anna decides before the first App Store release (recommended `com.annaastakhova`, from her domain). Until then use it as a working value and remind her before the first TestFlight build. The first pilot, [Lehit](../projects/lehit.md), currently uses `com.astakhova`.
 - Interface: **SwiftUI**; Language: **Swift**; Storage and tests: as agreed in step 1.
-- Save it in the projects folder, with **Create Git repository on my Mac** ticked.
+- Save it in `/Users/ann/Documents/Projects` (see [`../constitution/conventions.md`](../constitution/conventions.md#local-folders)), with **Create Git repository on my Mac** ticked.
 
 Why Anna does this step: Xcode creates signing and project settings correctly in one minute; doing it by script is fragile.
 
