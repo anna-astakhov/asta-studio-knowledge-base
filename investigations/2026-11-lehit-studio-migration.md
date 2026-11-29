@@ -121,6 +121,13 @@ Data safety: steps 0–3 and 5–6 do not change stored data. Step 4 is the only
 
 While the migration runs, design edits go to `migration/studio`, not to `main`. An urgent fix on `main` is merged into the branch the same day.
 
+## Progress
+
+| Step | Status | Record |
+|------|--------|--------|
+| 0 `adopt-studio-workflow` | done 2026-11-29 | lehit PR #2 into `migration/studio`; self-hosted runner `anna-mac` registered, PR checks take about 30 s; nightly run now watches `migration/studio` |
+| 1 `baseline-specs` | next | |
+
 ## Skills and specs coverage
 
 | Need | Covered by | Gap and action |
@@ -138,7 +145,7 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 
 ## Findings
 
-Not yet: filled in as the steps land.
+- Step 0: GitHub Free has no branch protection for private repositories, so "merge only when green" is a process rule. A workflow's manual "Run workflow" button appears only once the file is on the default branch. The runner's first configure question is the runner group, not the name: press Return there (runbook updated).
 
 ## Recommendation
 

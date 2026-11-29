@@ -14,7 +14,7 @@ Safety: a runner runs the repo's code on this Mac. Attach it only to Anna's **pr
 2. Choose **macOS** and architecture **ARM64**.
 3. Open **Terminal**. Run the commands from the **Download** block one by one, in a new folder: GitHub suggests `mkdir actions-runner && cd actions-runner`; use `mkdir ~/actions-runner-<repo> && cd ~/actions-runner-<repo>` so each repo gets its own folder.
 4. Run the `./config.sh --url … --token …` line from the **Configure** block. The token is on that page and is yours: paste it only into Terminal, never into a chat. Answer the questions:
-   - runner group: press Return;
+   - the first question is the runner **group**, not the name: press Return (typing a name there stops the setup; just run `./config.sh …` again);
    - name: `anna-mac` and press Return;
    - additional labels: press Return (the default labels `self-hosted`, `macOS`, `ARM64` are what the workflow asks for);
    - work folder: press Return.
