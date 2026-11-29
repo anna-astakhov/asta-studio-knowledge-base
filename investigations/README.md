@@ -27,3 +27,4 @@ Link to the resulting ADR, change, doc update, or "no action".
 | Investigation | Question | Status |
 |---------------|----------|--------|
 | [2026-11-web-kit-engineering-review](2026-11-web-kit-engineering-review.md) | What in the web kit to keep, simplify or rebuild | closed: kit retired (ADR 0002) |
+| [2026-11-lehit-studio-migration](2026-11-lehit-studio-migration.md) | How to rebuild Lehit on the studio structure and workflow without losing features or data | open: migration in progress |

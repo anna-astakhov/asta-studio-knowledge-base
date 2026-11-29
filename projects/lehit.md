@@ -1,11 +1,11 @@
 # lehit
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
 
 | Field | Value |
 |-------|-------|
 | Type | own-product |
-| Platform | ios (macOS planned) |
+| Platform | ios (macOS later, rebuilt on the new shell) |
 | Status | active |
 | Repository | https://github.com/anna-astakhov/lehit (private) |
 | Live | — (not released) |
@@ -69,6 +69,7 @@ Still open:
 | 2026-11-23 | Lehit 2 rework: packs, collection, decks, new design system | `docs/flows/packs-collection-decks.md` |
 | 2026-11-24 | Native iOS controls with glass replace custom controls | `CLAUDE.md`, key decisions |
 | 2026-11-28 | Chosen as the first iOS pilot; private GitHub repo created | `main` at `2c2703e` |
+| 2026-11-29 | Studio migration planned: rebuild in place on `migration/studio` as a stable library (words, progress) plus changeable mechanics (packs, decks, learning, onboarding); old Mac UI removed; OpenSpec and CI on a self-hosted runner | [investigation](../investigations/2026-11-lehit-studio-migration.md) |
 
 ## Lessons for the studio
 
@@ -77,7 +78,7 @@ Still open:
 ## Open questions
 
 - Release order: which part of the full scope goes to the App Store first. Not yet decided.
-- Moving Lehit into the studio workflow (English `AGENTS.md`, OpenSpec changes per [ADR 0001](../decisions/0001-studio-sdd-setup.md)) or keeping its own `CLAUDE.md` and `docs/flows/`. Not yet decided.
+- ~~Moving Lehit into the studio workflow~~: decided 2026-11-29, fully (English `AGENTS.md`, OpenSpec, pull requests). Plan and progress: [studio migration](../investigations/2026-11-lehit-studio-migration.md).
 - Bundle ID: Lehit uses `com.astakhova.lehit2` (App Group `group.com.astakhova.lehit2`). The studio prefix is not decided yet; the recommended value is `com.annaastakhova` (see [`runbooks/new-ios-project.md`](../runbooks/new-ios-project.md)). Remind Anna before the first TestFlight build, since the bundle ID cannot change after the app is created in App Store Connect.
 - Wiktionary CC BY-SA share-alike terms for the bundled dictionary: check before release (from the project's tech map).
 - Public code for the portfolio: the repo is private; whether and when to open it (dictionary data licences). Not yet decided.
