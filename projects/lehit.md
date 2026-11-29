@@ -69,7 +69,7 @@ Still open:
 | 2026-11-23 | Lehit 2 rework: packs, collection, decks, new design system | `docs/flows/packs-collection-decks.md` |
 | 2026-11-24 | Native iOS controls with glass replace custom controls | `CLAUDE.md`, key decisions |
 | 2026-11-28 | Chosen as the first iOS pilot; private GitHub repo created | `main` at `2c2703e` |
-| 2026-11-29 | Studio migration planned: rebuild in place on `migration/studio`, old Mac UI removed, OpenSpec and CI on a self-hosted runner | [investigation](../investigations/2026-11-lehit-studio-migration.md) |
+| 2026-11-29 | Studio migration planned: rebuild in place on `migration/studio` as a stable library (words, progress) plus changeable mechanics (packs, decks, learning, onboarding); old Mac UI removed; OpenSpec and CI on a self-hosted runner | [investigation](../investigations/2026-11-lehit-studio-migration.md) |
 
 ## Lessons for the studio
 
