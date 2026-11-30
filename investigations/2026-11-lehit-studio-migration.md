@@ -131,7 +131,8 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 | 3a `restructure-packages` | done 2026-11-30 | lehit PR #6: `Packages/LehitKit` (module `LehitCore`, Swift 6 mode: no code changes needed), `App/` by feature, `Extensions/`, `UITests/` |
 | 3b `design-module` | done 2026-11-30 | lehit PR #7: `Packages/LehitDesign`, a separate iOS-only package (the core tests stay on the Mac); about 190 public declarations; 22 unused icons removed |
 | 4 `split-library-and-play` | done 2026-11-30 | lehit PR #8: library and play stores in one container; packs and decks refer to words by ID; one-time copy move of the old store, kept as a backup; checked on the 2026-11-30 fixture, copies of two phone backups (local only) and live in the simulator |
-| 4+ `mechanic-modules` | next | `LehitCollection` (packs and decks: they refer to each other), `LehitLearning`, `LehitOnboarding`, a store-assembly module |
+| 4+ `mechanic-modules` | done 2026-11-30 | lehit PR #9: `LehitCore`, `LehitCollection`, `LehitLearning`, `LehitOnboarding`, `LehitStore` in one product; dependencies point down; shared members `package`, nothing new public |
+| 5 `split-app-model` | next | |
 | after 4 | mechanic modules | packs, decks, learning, onboarding as their own targets: possible only once step 4 removes the `Word`–`Pack`/`Deck` relationships |
 
 ## Skills and specs coverage
