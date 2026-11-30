@@ -130,7 +130,8 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 | 2 `remove-legacy-mac-and-folders` | done 2026-11-30 | lehit PR #5: iOS only; Folder model removed with a fixture-store test; old folder files open as packs; about 1,300 lines of design-system code only the old screens used removed; catalogue pictures from the simulator (`tools/design-snapshots.sh`); full UI gate green (79 states, 17 min) |
 | 3a `restructure-packages` | done 2026-11-30 | lehit PR #6: `Packages/LehitKit` (module `LehitCore`, Swift 6 mode: no code changes needed), `App/` by feature, `Extensions/`, `UITests/` |
 | 3b `design-module` | done 2026-11-30 | lehit PR #7: `Packages/LehitDesign`, a separate iOS-only package (the core tests stay on the Mac); about 190 public declarations; 22 unused icons removed |
-| 4 `split-library-and-play` | next | |
+| 4 `split-library-and-play` | done 2026-11-30 | lehit PR #8: library and play stores in one container; packs and decks refer to words by ID; one-time copy move of the old store, kept as a backup; checked on the 2026-11-30 fixture, copies of two phone backups (local only) and live in the simulator |
+| 4+ `mechanic-modules` | next | `LehitCollection` (packs and decks: they refer to each other), `LehitLearning`, `LehitOnboarding`, a store-assembly module |
 | after 4 | mechanic modules | packs, decks, learning, onboarding as their own targets: possible only once step 4 removes the `Word`–`Pack`/`Deck` relationships |
 
 ## Skills and specs coverage
@@ -155,6 +156,7 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 - Step 2: the CI runner (a service) has another `TMPDIR` than a terminal, so the UI-run lock must use the user's temp folder (runbook updated). The PR check covers the whole PR, so a docs-only last commit re-runs the full UI gate: archive the OpenSpec change together with the last fixes.
 - Step 3a: the core built in Swift 6 language mode with no changes. A UI walk that waited for an animating screen to go idle timed out under memory pressure (also on `main` before the migration); walks run with still objects (`-LehitStill`), and `check.sh` names failing UI tests.
 - Step 3b: after the move, four key-decision greps still searched `Shared/` and passed because the folder was gone; a check must fail when the folder it checks is missing (`check.sh` now stops). CI on a self-hosted runner breaks when the Mac sleeps or the runner drops: rerun, and keep the Mac awake on power during a run.
+- Step 4: tests passed while the app never ran the move: `URL.path()` percent-encodes the space in "Application Support", so file checks failed only on a device; test with a space in the path. A store move must be interruption-safe (work folder, the completeness marker moved last) and must never open the original. Replacing relationships with IDs turned per-card lookups into fetches; a UI walk timing out was the first sign. A script with an empty simulator path reached the Mac's own `/Library/Application Support`: guard every path variable before `cd`/`rm`.
 
 ## Recommendation
 
