@@ -30,7 +30,7 @@ Unless the brief says otherwise:
 
 ## Client review
 
-Until the review hub [`asta-review`](../../projects/asta-review.md) is live: the client approves each stage on a preview link, and Claude records the approval (what, when, by whom, link) in the project repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+About, moodboard and wireframe are made and approved in the review hub [`asta-review`](../../projects/asta-review.md) (https://review.annaastakhova.com); the exports are committed to the client repo. Design and build are approved on the site's preview link, and Claude records the approval (what, when, by whom, link) in `docs/approvals.md`. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
 
 ## Never suggest
 

@@ -1,6 +1,6 @@
 # New web client project
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 When to use: a client agreed to a website. Defaults (stack, hosting, what every site gets) are in [`../platforms/web/README.md`](../platforms/web/README.md).
 
@@ -23,7 +23,13 @@ When to use: a client agreed to a website. Defaults (stack, hosting, what every 
 
 ## 4. Client stages
 
-- Moodboard → wireframe → design → build, each approved by the client on a preview link and recorded in the repo. See [`../studio/client-lifecycle.md`](../studio/client-lifecycle.md).
+- **In the review hub** (https://review.annaastakhova.com, [`asta-review`](../projects/asta-review.md)):
+  - Anna creates the project (name, client language Ukrainian or English) and sends the client its secret link.
+  - **About:** Anna fills the five sections from the brief; the client approves; `about.md` goes to the client repo.
+  - **Moodboard:** up to four directions; the client picks one and approves; Claude copies it into the change's `direction.md`.
+  - **Wireframe:** Claude drafts `wireframe.json` from the brief, Anna imports and edits it in the hub; the client comments and approves; the export (`wireframe.json`, `approval.md`) goes to the client repo.
+- **On the site's preview link:** design → build, approved by the client and recorded in `docs/approvals.md`.
+- See [`../studio/client-lifecycle.md`](../studio/client-lifecycle.md).
 - Visible work goes through OpenSpec changes: `asta-studio-core:explore` → `spec` → `build` → `finish`.
 - A change after an approval: `asta-studio-web:client-change`.
 
