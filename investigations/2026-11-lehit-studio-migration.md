@@ -129,7 +129,8 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 | 1 `baseline-specs` | done 2026-11-30 | lehit PR #3: 14 specs in `openspec/specs/` (9 library, 5 mechanics), every scenario names its test or `untested`; docs in English; `docs/flows/` removed. Also PR #4: `.gitignore` by Xcode and Swift practice |
 | 2 `remove-legacy-mac-and-folders` | done 2026-11-30 | lehit PR #5: iOS only; Folder model removed with a fixture-store test; old folder files open as packs; about 1,300 lines of design-system code only the old screens used removed; catalogue pictures from the simulator (`tools/design-snapshots.sh`); full UI gate green (79 states, 17 min) |
 | 3a `restructure-packages` | done 2026-11-30 | lehit PR #6: `Packages/LehitKit` (module `LehitCore`, Swift 6 mode: no code changes needed), `App/` by feature, `Extensions/`, `UITests/` |
-| 3b `design-module` | next | the design system as module `LehitDesign` (public API) |
+| 3b `design-module` | done 2026-11-30 | lehit PR #7: `Packages/LehitDesign`, a separate iOS-only package (the core tests stay on the Mac); about 190 public declarations; 22 unused icons removed |
+| 4 `split-library-and-play` | next | |
 | after 4 | mechanic modules | packs, decks, learning, onboarding as their own targets: possible only once step 4 removes the `Word`–`Pack`/`Deck` relationships |
 
 ## Skills and specs coverage
@@ -153,6 +154,7 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 - Step 1: all of Anna's projects live in `/Users/ann/Documents/Projects`, one clone each, so her IDE shows the branch Claude works on (`constitution/conventions.md`). Two Claude sessions on one folder and branch committed each other's work and added the same open questions twice: one session per change branch.
 - Step 2: the CI runner (a service) has another `TMPDIR` than a terminal, so the UI-run lock must use the user's temp folder (runbook updated). The PR check covers the whole PR, so a docs-only last commit re-runs the full UI gate: archive the OpenSpec change together with the last fixes.
 - Step 3a: the core built in Swift 6 language mode with no changes. A UI walk that waited for an animating screen to go idle timed out under memory pressure (also on `main` before the migration); walks run with still objects (`-LehitStill`), and `check.sh` names failing UI tests.
+- Step 3b: after the move, four key-decision greps still searched `Shared/` and passed because the folder was gone; a check must fail when the folder it checks is missing (`check.sh` now stops). CI on a self-hosted runner breaks when the Mac sleeps or the runner drops: rerun, and keep the Mac awake on power during a run.
 
 ## Recommendation
 
