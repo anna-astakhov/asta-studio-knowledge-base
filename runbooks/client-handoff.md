@@ -1,6 +1,6 @@
 # Client handoff
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 When to use: a client site is live and passed the launch check. Agree with the client **before the release** what they keep and what Anna keeps (hosting and care by Anna, or a full transfer).
 
@@ -8,6 +8,7 @@ When to use: a client site is live and passed the launch check. Agree with the c
 
 - [ ] Domain registrar.
 - [ ] Analytics property: client added as Administrator.
+- [ ] Search Console and Bing Webmaster Tools: client added as owner; Google Business Profile is the client's.
 - [ ] Lead inbox or sheet shared with the client.
 - [ ] Shopify: the store is the client's; Anna's collaborator access removed or kept by agreement.
 

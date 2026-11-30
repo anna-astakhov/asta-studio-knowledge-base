@@ -1,6 +1,6 @@
 # Web
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 Client websites. Each site is its own repo, built with Claude through the studio workflow ([ADR 0002](../../decisions/0002-retire-web-kit.md)). The former web kit [`template-site-builder`](../../projects/template-site-builder.md) is retired and kept only as a reference to borrow code from.
 
@@ -23,8 +23,7 @@ Unless the brief says otherwise:
 - **Contact form** to Telegram, email or Google Sheets (any combination), with Cloudflare Turnstile against spam. The kit's form module is the reference implementation; extract it once into a reusable piece when the first new site needs a form.
 - **Analytics** behind an own consent banner (Consent Mode v2): rejecting loads no analytics.
 - **Legal pages:** privacy policy and imprint with the real operator.
-- **SEO basics:** titles, descriptions, social preview image, `robots.txt`, sitemap, favicon.
-- **AI-search visibility:** JSON-LD and `/llms.txt`.
+- **SEO and GEO** (search engines and AI search) by [`seo-geo.md`](seo-geo.md): canonical URLs, titles and descriptions, social preview image, `robots.txt` and sitemap, JSON-LD, `/llms.txt`, AI search bots allowed, content written answer-first, Search Console, Bing Webmaster Tools and AI-referral tracking.
 - **Security headers:** CSP and the usual headers in `public/_headers` (works on Cloudflare and Netlify).
 - **Quality bar:** Lighthouse (mobile) performance ≥ 90, accessibility ≥ 95, best practices ≥ 90; the rules in [`../../design/rules.md`](../../design/rules.md).
 - **Unverifiable facts** (prices, numbers, testimonials) are marked `toConfirm`, never invented.
@@ -44,6 +43,7 @@ Framer, Vercel, or a fixed section order for landings.
 
 ## Checklists
 
+- [`seo-geo.md`](seo-geo.md): SEO and GEO standard (technical, content, analytics).
 - [`launch-checklist.md`](launch-checklist.md): before and after a site goes live.
 
 ## Open questions
