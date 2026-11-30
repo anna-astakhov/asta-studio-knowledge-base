@@ -127,7 +127,8 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 |------|--------|--------|
 | 0 `adopt-studio-workflow` | done 2026-11-29 | lehit PR #2 into `migration/studio`; self-hosted runner `anna-mac` registered, PR checks take about 30 s; nightly run now watches `migration/studio` |
 | 1 `baseline-specs` | done 2026-11-30 | lehit PR #3: 14 specs in `openspec/specs/` (9 library, 5 mechanics), every scenario names its test or `untested`; docs in English; `docs/flows/` removed. Also PR #4: `.gitignore` by Xcode and Swift practice |
-| 2 `remove-legacy-mac-and-folders` | next | |
+| 2 `remove-legacy-mac-and-folders` | done 2026-11-30 | lehit PR #5: iOS only; Folder model removed with a fixture-store test; old folder files open as packs; about 1,300 lines of design-system code only the old screens used removed; catalogue pictures from the simulator (`tools/design-snapshots.sh`); full UI gate green (79 states, 17 min) |
+| 3 `restructure-packages` | next | |
 
 ## Skills and specs coverage
 
@@ -148,6 +149,7 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 
 - Step 0: GitHub Free has no branch protection for private repositories, so "merge only when green" is a process rule. A workflow's manual "Run workflow" button appears only once the file is on the default branch. The runner's first configure question is the runner group, not the name: press Return there (runbook updated).
 - Step 1: all of Anna's projects live in `/Users/ann/Documents/Projects`, one clone each, so her IDE shows the branch Claude works on (`constitution/conventions.md`). Two Claude sessions on one folder and branch committed each other's work and added the same open questions twice: one session per change branch.
+- Step 2: the CI runner (a service) has another `TMPDIR` than a terminal, so the UI-run lock must use the user's temp folder (runbook updated). The PR check covers the whole PR, so a docs-only last commit re-runs the full UI gate: archive the OpenSpec change together with the last fixes.
 
 ## Recommendation
 
