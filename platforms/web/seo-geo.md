@@ -58,9 +58,9 @@ Rules:
 
 ### AI crawlers
 
-AI companies use separate bots for search answers and for model training. Search and user bots must be allowed, or the site cannot be cited.
+AI companies use separate bots for search answers and for model training. Search and user bots must be allowed, or the site cannot be cited. Training bots are allowed too, by default ([ADR 0006](../../decisions/0006-allow-ai-training-bots.md)): `robots.txt` blocks no AI bot unless the client asks, with the reason in the client repo.
 
-| Company | Search and user bots (allow) | Training bot (see open questions) |
+| Company | Search and user bots | Training bot |
 |---------|------------------------------|-----------------------------------|
 | OpenAI | `OAI-SearchBot`, `ChatGPT-User` | `GPTBot` |
 | Anthropic | `Claude-SearchBot`, `Claude-User` | `ClaudeBot` |
@@ -112,5 +112,4 @@ Read the numbers as a lower bound: visitors who reject consent are not in GA4, a
 
 ## Open questions
 
-- Training bots (`GPTBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`): allow or block by default? Not yet decided; until then, ask per client.
 - How often the GEO check and the Search Console review run after handoff, and who runs them: Not yet decided.

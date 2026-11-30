@@ -23,7 +23,7 @@ Unless the brief says otherwise:
 - **Contact form** to Telegram, email or Google Sheets (any combination), with Cloudflare Turnstile against spam. The kit's form module is the reference implementation; extract it once into a reusable piece when the first new site needs a form.
 - **Analytics** behind an own consent banner (Consent Mode v2): rejecting loads no analytics.
 - **Legal pages:** privacy policy and imprint with the real operator.
-- **SEO and GEO** (search engines and AI search) by [`seo-geo.md`](seo-geo.md): canonical URLs, titles and descriptions, social preview image, `robots.txt` and sitemap, JSON-LD, `/llms.txt`, AI search bots allowed, content written answer-first, Search Console, Bing Webmaster Tools and AI-referral tracking.
+- **SEO and GEO** (search engines and AI search) by [`seo-geo.md`](seo-geo.md): canonical URLs, titles and descriptions, social preview image, `robots.txt` and sitemap, JSON-LD, `/llms.txt`, all AI bots allowed, content written answer-first, Search Console, Bing Webmaster Tools and AI-referral tracking.
 - **Security headers:** CSP and the usual headers in `public/_headers` (works on Cloudflare and Netlify).
 - **Quality bar:** Lighthouse (mobile) performance ≥ 90, accessibility ≥ 95, best practices ≥ 90; the rules in [`../../design/rules.md`](../../design/rules.md).
 - **Unverifiable facts** (prices, numbers, testimonials) are marked `toConfirm`, never invented.

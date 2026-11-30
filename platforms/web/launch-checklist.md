@@ -31,7 +31,7 @@ On the live domain, on desktop and on a phone:
 Standard: [`seo-geo.md`](seo-geo.md).
 
 - [ ] `robots.txt` allows indexing and points to the sitemap; no `noindex` in the page source.
-- [ ] AI search bots are not blocked, neither in `robots.txt` nor in the Cloudflare bot and AI crawler settings.
+- [ ] AI bots (search and training) are not blocked, neither in `robots.txt` nor in the Cloudflare bot and AI crawler settings, unless the client asked otherwise.
 - [ ] Every page: canonical URL on the production host, unique title and description, exactly one `h1`.
 - [ ] JSON-LD parses, passes the Rich Results Test and matches the visible content.
 - [ ] `/llms.txt` opens and lists the key pages.

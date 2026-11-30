@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 Architecture decision records for choices that affect more than one project. A decision inside one project lives in that project's repo. One file per decision: `NNNN-short-title.md` (zero-padded, sequential), from [`_template.md`](_template.md). Accepted ADRs are never edited; supersede them with a new one.
 
@@ -13,3 +13,4 @@ Architecture decision records for choices that affect more than one project. A d
 | [0003](0003-ios-minimum-version.md) | iOS apps target iOS 26 as the minimum version | accepted | 2026-11-28 |
 | [0004](0004-ios-app-architecture.md) | iOS app architecture: SwiftUI with @Observable models, logic in a local Swift package | accepted | 2026-11-28 |
 | [0005](0005-ios-persistence.md) | iOS persistence: SwiftData with a CloudKit-compatible schema, local first | accepted | 2026-11-28 |
+| [0006](0006-allow-ai-training-bots.md) | Client sites allow AI training bots by default | accepted | 2026-11-30 |
