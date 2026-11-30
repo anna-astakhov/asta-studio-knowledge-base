@@ -128,7 +128,9 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 | 0 `adopt-studio-workflow` | done 2026-11-29 | lehit PR #2 into `migration/studio`; self-hosted runner `anna-mac` registered, PR checks take about 30 s; nightly run now watches `migration/studio` |
 | 1 `baseline-specs` | done 2026-11-30 | lehit PR #3: 14 specs in `openspec/specs/` (9 library, 5 mechanics), every scenario names its test or `untested`; docs in English; `docs/flows/` removed. Also PR #4: `.gitignore` by Xcode and Swift practice |
 | 2 `remove-legacy-mac-and-folders` | done 2026-11-30 | lehit PR #5: iOS only; Folder model removed with a fixture-store test; old folder files open as packs; about 1,300 lines of design-system code only the old screens used removed; catalogue pictures from the simulator (`tools/design-snapshots.sh`); full UI gate green (79 states, 17 min) |
-| 3 `restructure-packages` | next | |
+| 3a `restructure-packages` | in review | lehit PR #6: `Packages/LehitKit` (module `LehitCore`, Swift 6 mode: no code changes needed), `App/` by feature, `Extensions/`, `UITests/` |
+| 3b `design-module` | next | the design system as module `LehitDesign` (public API) |
+| after 4 | mechanic modules | packs, decks, learning, onboarding as their own targets: possible only once step 4 removes the `Word`–`Pack`/`Deck` relationships |
 
 ## Skills and specs coverage
 
