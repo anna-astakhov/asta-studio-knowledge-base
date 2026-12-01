@@ -1,6 +1,6 @@
 # Web
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 Client websites. Each site is its own repo, built with Claude through the studio workflow ([ADR 0002](../../decisions/0002-retire-web-kit.md)). The former web kit [`template-site-builder`](../../projects/template-site-builder.md) is retired and kept only as a reference to borrow code from.
 
@@ -31,7 +31,7 @@ Unless the brief says otherwise:
 
 ## Client review
 
-Until the review hub [`asta-review`](../../projects/asta-review.md) is live: the client approves each stage on a preview link, and Claude records the approval (what, when, by whom, link) in the project repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+Moodboard and wireframe are reviewed in the hub [`asta-review`](../../projects/asta-review.md): the client opens a secret link, pins comments and approves; each approval is a frozen snapshot with a fingerprint and a date, kept in the hub's history. Claude drafts the wireframe as `wireframe.json` (schema at `https://asta-review.zhmenka.workers.dev/wireframe.schema.json`) and Anna imports it. After the wireframe is approved, Anna downloads `wireframe.json` and `approval.md` and Claude commits both to the client repo, so the repo holds a copy of the contract. The design stage and the built site are still approved on the preview link and recorded in the client repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
 
 ## Never suggest
 
