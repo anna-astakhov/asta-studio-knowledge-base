@@ -1,6 +1,6 @@
 # Lehit studio migration
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: open
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: closed
 
 Time box: the audit and plan took one session (2026-11-29). The migration runs as a series of OpenSpec changes on one branch; this page tracks it until the merge into `main`, then the lasting facts move to ADRs and the project card.
 
@@ -133,7 +133,8 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 | 4 `split-library-and-play` | done 2026-11-30 | lehit PR #8: library and play stores in one container; packs and decks refer to words by ID; one-time copy move of the old store, kept as a backup; checked on the 2026-11-30 fixture, copies of two phone backups (local only) and live in the simulator |
 | 4+ `mechanic-modules` | done 2026-11-30 | lehit PR #9: `LehitCore`, `LehitCollection`, `LehitLearning`, `LehitOnboarding`, `LehitStore` in one product; dependencies point down; shared members `package`, nothing new public |
 | 5 `split-app-model` | done 2026-11-30 | lehit PR #10: `AppModel` shared, plus `CollectionModel`, `LearningModel`, `OnboardingModel` beside their screens; a main-thread freeze on Start over (reminders over XPC) fixed |
-| 6 `test-audit` | next | |
+| 6 `test-audit` | done 2026-12-01 | lehit PR #11: library scenarios covered, device-only scenarios listed in `docs/testing-plan.md`; every UI walk runs with still objects |
+| 7 Merge | done 2026-12-01 | lehit PR #12 (machine sounds load lazily: the first onboarding screen froze on the audio server), PR #13 `migration/studio` → `main`; full UI gate green on one simulator (19 tests); phone store backed up, installed on Anna's iPhone: 7/7 words, 19/19 senses, 7/7 contexts moved, old store kept as a backup; Anna's pass OK; nightly gate now on `main` |
 | after 4 | mechanic modules | packs, decks, learning, onboarding as their own targets: possible only once step 4 removes the `Word`–`Pack`/`Deck` relationships |
 
 ## Skills and specs coverage
@@ -158,6 +159,7 @@ While the migration runs, design edits go to `migration/studio`, not to `main`. 
 - Step 2: the CI runner (a service) has another `TMPDIR` than a terminal, so the UI-run lock must use the user's temp folder (runbook updated). The PR check covers the whole PR, so a docs-only last commit re-runs the full UI gate: archive the OpenSpec change together with the last fixes.
 - Step 3a: the core built in Swift 6 language mode with no changes. A UI walk that waited for an animating screen to go idle timed out under memory pressure (also on `main` before the migration); walks run with still objects (`-LehitStill`), and `check.sh` names failing UI tests.
 - Step 3b: after the move, four key-decision greps still searched `Shared/` and passed because the folder was gone; a check must fail when the folder it checks is missing (`check.sh` now stops). CI on a self-hosted runner breaks when the Mac sleeps or the runner drops: rerun, and keep the Mac awake on power during a run.
+- Step 7: two parallel simulator clones on a 16 GB Mac made the long UI walks time out (Start over 168 s on a clone, 50 s alone); the gate now always runs on one simulator. A free Apple ID's signing profile lasts 7 days and Xcode renews it only with the Apple ID added in Xcode → Settings → Accounts; an expired profile blocks installs. Right after the merge Anna asked for test profiles (Mine / Half a year / Newcomer, PRs #15–16): with 300 words and 17k answers, reading each word's log per redraw cost about 1.6 s; the log is now read once per change.
 - Step 4: tests passed while the app never ran the move: `URL.path()` percent-encodes the space in "Application Support", so file checks failed only on a device; test with a space in the path. A store move must be interruption-safe (work folder, the completeness marker moved last) and must never open the original. Replacing relationships with IDs turned per-card lookups into fetches; a UI walk timing out was the first sign. A script with an empty simulator path reached the Mac's own `/Library/Application Support`: guard every path variable before `cd`/`rm`.
 
 ## Recommendation
@@ -166,4 +168,4 @@ After the merge: ADR 0006 "iOS app layout: a stable library and changeable mecha
 
 ## Outcome
 
-Not yet: the migration is in progress.
+Done 2026-12-01: merged into `main` and running on Anna's iPhone with her words intact. Still to do from the recommendation: ADRs 0006 and 0007, `ios-setup` and the new-iOS-project runbook, the project card milestone, case-study material.
