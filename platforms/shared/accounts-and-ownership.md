@@ -1,6 +1,6 @@
 # Accounts and ownership
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 Who owns which account, and how secrets are handled. The rule: **the client owns the client's things from the start**; moving ownership later is slower and riskier.
 
@@ -25,7 +25,7 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 |---------|-------|-------|
 | Apple Developer Program | Anna | Not enrolled yet; see [`../ios/README.md`](../ios/README.md#accounts) |
 | App Store Connect apps | Anna | |
-| GitHub repositories | Anna | Public for portfolio, or a public mirror |
+| GitHub repositories | Anna | Private by default |
 
 ## Studio repositories
 

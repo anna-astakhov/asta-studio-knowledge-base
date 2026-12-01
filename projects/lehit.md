@@ -1,6 +1,6 @@
 # lehit
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
@@ -15,7 +15,7 @@ Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
 
 ## Goal
 
-Collect English words while reading, without friction: select a word and a card builds itself (English definition, transcription, the sentence it came from), then learn it on the phone. Audience B1–C1, global market. This is the **first iOS pilot** (Anna, 2026-11-28): the target is an App Store release plus a case study ([portfolio strategy](../studio/portfolio-strategy.md)).
+Collect English words while reading, without friction: select a word and a card builds itself (English definition, transcription, the sentence it came from), then learn it on the phone. Audience B1–C1, global market. This is the **first iOS pilot** (Anna, 2026-11-28): the target is an App Store release.
 
 ## Product scope
 
@@ -81,8 +81,3 @@ Still open:
 - ~~Moving Lehit into the studio workflow~~: decided 2026-11-29, fully (English `AGENTS.md`, OpenSpec, pull requests). Plan and progress: [studio migration](../investigations/2026-11-lehit-studio-migration.md).
 - Bundle ID: Lehit uses `com.astakhova.lehit2` (App Group `group.com.astakhova.lehit2`). The studio prefix is not decided yet; the recommended value is `com.annaastakhova` (see [`runbooks/new-ios-project.md`](../runbooks/new-ios-project.md)). Remind Anna before the first TestFlight build, since the bundle ID cannot change after the app is created in App Store Connect.
 - Wiktionary CC BY-SA share-alike terms for the bundled dictionary: check before release (from the project's tech map).
-- Public code for the portfolio: the repo is private; whether and when to open it (dictionary data licences). Not yet decided.
-
-## Portfolio
-
-- Case study: planned, `portfolio/lehit.md` once there is a release.

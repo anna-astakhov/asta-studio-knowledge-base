@@ -1,6 +1,6 @@
 # template-site-builder
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
@@ -48,7 +48,3 @@ All in the kit repository:
 
 - The kit already practises spec-first work with client approvals; the studio lifecycle in [`../studio/client-lifecycle.md`](../studio/client-lifecycle.md) is taken from it.
 - Engineering concerns are collected in [`../investigations/2026-11-web-kit-engineering-review.md`](../investigations/2026-11-web-kit-engineering-review.md).
-
-## Portfolio
-
-- Case study: possible later ("how I built my own delivery kit"). Not planned yet.

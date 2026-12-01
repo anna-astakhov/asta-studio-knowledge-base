@@ -1,6 +1,6 @@
 # sukhovilova-site
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
@@ -35,9 +35,6 @@ A one-page business-card site for the client, moved from Framer to custom code s
 
 - None yet.
 
-## Portfolio
-
-- Case study: Not yet documented.
 
 ## Open questions
 
