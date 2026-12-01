@@ -1,6 +1,6 @@
 # Design rules
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: reviewed
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: reviewed
 
 Anna's hard rules for everything visual: Figma mockups and any UI built in code (web or iOS). Taste and per-project choices are in [`taste.md`](taste.md); these rules apply to every project.
 
@@ -16,10 +16,20 @@ Each rule says what to do when a check finds a problem: **auto-fix** (Claude fix
 
 ## 2. Nested container radii
 
-- Inner R = Outer R − Padding.
+- **Share the centre**: the inner corner's arc has the same centre as the outer corner's arc.
+- **Count the border**: the distance `d` between the edges is padding + the outer container's border width (padding 15 + border 1 → d = 16).
+- Inner R depends on `d`:
+
+  | Distance `d` | Inner R |
+  |---|---|
+  | d ≤ Outer R / 2 | Outer R − d (concentric) |
+  | Outer R / 2 < d ≤ Outer R | Outer R / 2 (floor: never sharper than half the outer radius) |
+  | Outer R < d < 2 × Outer R | Grows linearly from Outer R / 2 to the inner element's own radius |
+  | d ≥ 2 × Outer R | The inner element's own radius: it no longer reads as nested |
+
+  The rule is proportional: the thresholds are fractions of the outer radius, so it works for any R. Illustration only, outer R 12 and button's own R 12: d 4 → 8; d 8 → 6; d 18 → 9; d 24 or more → 12.
 - Deep nesting: the first nested level subtracts the full padding, every deeper level subtracts padding / 2. Example: radius 24, padding 8 → 16 → 12 → 8. Inner layers never end with sharp 0 corners.
 - Only the outermost radius must be even. Minimum radius: 2.
-- If padding ≥ outer radius, the rule does not apply.
 - Mismatch → **auto-fix**.
 
 ## 3. Spacing

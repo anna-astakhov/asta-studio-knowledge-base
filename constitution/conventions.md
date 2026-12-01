@@ -1,6 +1,6 @@
 # Conventions
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 ## Naming
 
@@ -19,6 +19,10 @@ Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
 - Commits: [Conventional Commits](https://www.conventionalcommits.org/) with lowercase subjects: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
 - Never commit secrets or `.env` files. Never force-push `main`.
 - Releases are git tags with semantic versions: `v1.0.0`, `v1.0.1` for fixes, `v1.1.0` for new features.
+- **Cadence for rounds of edits** (Anna, 2026-11-30), because there are always many edits:
+  - **Commit after every finished edit**, locally: cheap, and each one is a point to go back to.
+  - **Push once per round**, not per edit. A round is one screen or one topic (for example "the first screen", "the stage panel"). Claude says "round closed" and pushes; the push is the backup.
+  - **Deploy at milestones only, with a release tag** (`v0.2.0`), when a set of rounds is ready for clients. Not every round goes to production.
 
 ## Versions
 

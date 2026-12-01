@@ -30,7 +30,7 @@ Unless the brief says otherwise:
 
 ## Client review
 
-About, moodboard and wireframe are made and approved in the review hub [`asta-review`](../../projects/asta-review.md) (https://review.annaastakhova.com); the exports are committed to the client repo. Design and build are approved on the site's preview link, and Claude records the approval (what, when, by whom, link) in `docs/approvals.md`. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+About, moodboard and wireframe are made and approved in the review hub [`asta-review`](../../projects/asta-review.md) (https://review.annaastakhova.com): the client opens a secret link (no account), pins comments and approves; each approval is a frozen snapshot with a fingerprint and a date, kept in the hub's history. Claude drafts the wireframe as `wireframe.json` (schema at https://review.annaastakhova.com/wireframe.schema.json) and Anna imports it. After approval, Anna downloads the exports (`about.md`, `wireframe.json` + `approval.md`) and Claude commits them to the client repo, so the repo holds a copy of the contract. Design and build are approved on the site's preview link, and Claude records the approval (what, when, by whom, link) in `docs/approvals.md`. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
 
 ## Never suggest
 

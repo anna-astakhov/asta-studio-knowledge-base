@@ -1,14 +1,14 @@
 # asta-review
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
 | Type | studio-tool |
 | Platform | web |
-| Status | live; first real client project not created yet |
+| Status | live: first client project (Наталія Суховілова) approved through all three stages |
 | Repository | https://github.com/anna-astakhov/asta-review (private) |
-| Live | https://review.annaastakhova.com (`workers.dev` address turned off in `v0.1.2`) |
+| Live | https://review.annaastakhova.com (owner area `/admin` behind Cloudflare Access; clients open `/p/…` secret links; `workers.dev` address turned off in `v0.1.2`) |
 | Client | — |
 | Package | — |
 | Started | 2026-11-28 |
@@ -17,9 +17,20 @@ Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 One review hub for every client project, so feedback stops getting lost in messengers and every approval has proof. Anna builds the [moodboard](../constitution/glossary.md#moodboard) and the [wireframe](../constitution/glossary.md#wireframe) in the hub instead of Figma; clients comment with pins and approve through a secret link, with no account. Follow-up of [ADR 0002](../decisions/0002-retire-web-kit.md).
 
+## What it does
+
+- Anna creates a project per client and sends the client a secret link (no client account).
+- About page, moodboard (reference images in R2) and wireframe (one universal grey block set, pages, drag and drop; Claude's draft imports as `wireframe.json`, schema at `/wireframe.schema.json`).
+- Clients pin comments and approve a stage; each approval freezes a snapshot with a fingerprint and goes into the history.
+- The approved wireframe exports as `wireframe.json` and `approval.md` for Claude to commit to the client repo.
+
+## Stack
+
+Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloudflare Access for the owner area, Tailwind with the studio tokens, Lucide icons. Releases: a `v*` tag runs the GitHub `Release` workflow (checks, D1 migrations, deploy). Runbook: `docs/setup.md` in the repo.
+
 ## Where things live
 
-- Spec: `openspec/changes/add-review-hub/` in the repo (proposal, direction, specs, design, tasks).
+- Specs: `openspec/specs/` in the repo; the first change archived in `openspec/changes/archive/2026-12-01-add-review-hub/` (proposal, direction, design, tasks).
 - Reference: the archived [`template-site-builder`](template-site-builder.md) review module (PR #10 for the last panel design); screenshots in the repo's `docs/reference/`.
 
 ## Key decisions (2026-11-28, with Anna)
@@ -34,12 +45,15 @@ One review hub for every client project, so feedback stops getting lost in messe
 | Date | Milestone | Record (approval revision, release tag, version) |
 |------|-----------|--------------------------------------------------|
 | 2026-11-28 | Spec agreed, repo created | `openspec/changes/add-review-hub` |
-| 2026-11-30 | First release; then the custom domain | `v0.1.0`, `v0.1.1`, `v0.1.2` |
+| 2026-11-30 | Live on workers.dev with the design-audit fixes; release workflow added | `v0.1.0` |
+| 2026-11-30 | Own address review.annaastakhova.com; workers.dev turned off | `v0.1.1`, `v0.1.2` |
+| 2026-12-01 | Comment mode, drag to swap in the moodboard, project icon; first client project approved; change archived | `v0.1.3`, PR anna-astakhov/asta-review#4 |
 
 ## Open questions
 
 - Panel typeface: decided 2026-11-30, Google Sans (and Google Sans Code for colour values), see `src/styles/tokens.css` in the repo.
 - Custom domain: decided, `review.annaastakhova.com`.
+- Stylish redesign of the wireframe block set: a later change.
 
 ## Lessons for the studio
 
