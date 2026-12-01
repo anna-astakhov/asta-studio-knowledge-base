@@ -1,6 +1,6 @@
 # Web
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 Client websites. Each site is its own repo, built with Claude through the studio workflow ([ADR 0002](../../decisions/0002-retire-web-kit.md)). The former web kit [`template-site-builder`](../../projects/template-site-builder.md) is retired and kept only as a reference to borrow code from.
 
@@ -22,6 +22,7 @@ Unless the brief says otherwise:
 
 - **Contact form** to Telegram, email or Google Sheets (any combination), with Cloudflare Turnstile against spam. The kit's form module is the reference implementation; extract it once into a reusable piece when the first new site needs a form.
 - **Analytics** behind an own consent banner (Consent Mode v2): rejecting loads no analytics.
+- **Optional, at the client's request:** Plerdy heatmaps and session recordings on the free plan, behind the same consent banner ([`seo-geo.md`](seo-geo.md#plerdy-optional-at-the-clients-request)).
 - **Legal pages:** privacy policy and imprint with the real operator.
 - **SEO and GEO** (search engines and AI search) by [`seo-geo.md`](seo-geo.md): canonical URLs, titles and descriptions, social preview image, `robots.txt` and sitemap, JSON-LD, `/llms.txt`, all AI bots allowed, content written answer-first, Search Console, Bing Webmaster Tools and AI-referral tracking.
 - **Security headers:** CSP and the usual headers in `public/_headers` (works on Cloudflare and Netlify).

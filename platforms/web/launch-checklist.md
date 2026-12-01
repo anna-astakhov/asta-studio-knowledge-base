@@ -1,6 +1,6 @@
 # Web launch checklist
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 Studio-level checks for any public website, whatever it is built with. Project-specific steps (exact menu paths for its hosting) live in the project repo.
 
@@ -25,6 +25,7 @@ On the live domain, on desktop and on a phone:
 
 - [ ] Consent banner on first visit; rejecting loads no analytics; accepting records a visit.
 - [ ] Privacy policy and imprint show the real operator.
+- [ ] If the site uses Plerdy ([`seo-geo.md`](seo-geo.md#plerdy-optional-at-the-clients-request)): it loads only after consent, the privacy policy names it, and its domains are in the CSP with no console errors.
 
 ## Search and sharing
 

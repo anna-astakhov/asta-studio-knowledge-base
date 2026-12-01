@@ -1,6 +1,6 @@
 # SEO and GEO
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 The studio standard for being found in search engines (**SEO**) and cited by AI assistants and AI search (**GEO**, generative engine optimisation: ChatGPT search, Perplexity, Google AI Overviews and Gemini, Copilot, Claude). It applies to every public client site unless the brief says otherwise.
 
@@ -96,6 +96,7 @@ The aim: know whether people and AI engines find the site, and whether visits tu
 | Google Search Console (domain property, verified by DNS) | Which Google queries show the site, clicks, indexing errors, Core Web Vitals | No: no code on the site |
 | Bing Webmaster Tools (can import from Search Console) | The same for Bing, whose index also feeds Copilot and other AI search | No |
 | GA4 behind the consent banner (studio default, see [`README.md`](README.md#what-every-site-gets)) | Visits, sources, leads | Yes |
+| [Plerdy](https://www.plerdy.com/) behind the consent banner, **only if the client wants it** (see below) | How visitors behave on a page: heatmaps, session recordings, JS and 404 errors | Yes |
 | Cloudflare bot and AI crawler analytics (where the plan offers it) | Which AI crawlers fetch the site and how often | No: server side |
 | Manual GEO check | Whether AI assistants mention or cite the business | No |
 
@@ -108,8 +109,21 @@ Set up at launch:
 
 Manual GEO check: ask the target questions in ChatGPT (search on), Perplexity, Google (AI Overview) and Claude; record per question whether the business is mentioned or linked and which competitors are. Log it in `docs/seo.md` with the date.
 
+### Plerdy (optional, at the client's request)
+
+Added when the client wants to see how visitors behave on the site, not by default: every script adds weight and a line in the privacy policy.
+
+- **Free plan only.** No paid plans, no add-ons and no Plerdy MCP (the MCP is paid only). Free limits as of 2026-12-01: one site, 100 page views a day, heatmaps on 3 pages, 500 session recordings in total, data kept 1 month.
+- **Heatmap pages:** the home page, the page with the main form and the most visited page.
+- **After consent only:** the script loads through the same consent banner as GA4; rejecting loads no Plerdy.
+- **The client owns the account**, as with GA4 and Search Console; Anna is added as a user.
+- **Privacy policy** names Plerdy (operator in Ukraine, data hosted in Germany, per Plerdy's own policy).
+- **CSP:** Plerdy's script and data domains are added to `public/_headers`.
+- **Performance:** Plerdy does not publish the script weight. PageSpeed Insights runs without consent, so it never loads Plerdy: on the first site, run Lighthouse in Chrome DevTools after accepting consent and record the result here.
+
 Read the numbers as a lower bound: visitors who reject consent are not in GA4, and many AI visits arrive without a referrer and show as direct traffic.
 
 ## Open questions
 
+- Plerdy's exact script and data domains for the CSP, and its effect on Lighthouse: Not yet documented (fill in on the first site that uses it).
 - How often the GEO check and the Search Console review run after handoff, and who runs them: Not yet decided.
