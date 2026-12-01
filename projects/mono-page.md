@@ -1,6 +1,6 @@
 # mono-page
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
@@ -15,7 +15,7 @@ Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
 
 ## Goal
 
-Anna's personal holding page ("product design engineer, open to collaboration") while the main portfolio site is in progress.
+Anna's personal holding page ("product design engineer, open to collaboration") while the main site is in progress.
 
 ## Where things live
 
@@ -31,7 +31,3 @@ Anna's personal holding page ("product design engineer, open to collaboration") 
 ## Lessons for the studio
 
 - None yet.
-
-## Portfolio
-
-- This page is the portfolio entry point until the main site exists. See [`../studio/portfolio-strategy.md`](../studio/portfolio-strategy.md).

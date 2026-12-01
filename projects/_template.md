@@ -32,6 +32,3 @@ One or two sentences: the problem and the outcome.
 
 - None yet. Generic lessons also go to `feedback/` or `learning/`.
 
-## Portfolio
-
-- Case study: link to `portfolio/<name>.md`, or "not planned".

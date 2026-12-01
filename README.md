@@ -1,6 +1,6 @@
 # asta-studio-knowledge-base
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 The single source of truth for ASTA Studio: the rules, design standards, platform defaults, procedures and decisions behind every client website and iOS app the studio ships.
 
@@ -18,7 +18,7 @@ A skill says *how* to do something ("read the release runbook, ship to TestFligh
 ## What belongs here
 
 - Studio rules and working agreements: principles, conventions, work lanes, glossary (`constitution/`).
-- Studio model: services, client lifecycle, portfolio strategy (`studio/`).
+- Studio model: services, client lifecycle (`studio/`).
 - Design standards: taste, hard rules, tokens, pipelines, Figma conventions, references, patterns (`design/`).
 - Platform knowledge for web and iOS: default stack, checklists, known pitfalls, account ownership (`platforms/`).
 - Procedures that span accounts or repositories (`runbooks/`).
@@ -26,7 +26,7 @@ A skill says *how* to do something ("read the release runbook, ship to TestFligh
 - Decisions that affect more than one project (`decisions/`).
 - Time-boxed questions and their findings (`investigations/`).
 - Concepts Anna knows and at which level, so explanations adapt (`learning/`).
-- Portfolio case studies (`portfolio/`) and ideas to improve skills and tooling (`feedback/`).
+- Ideas to improve skills and tooling (`feedback/`).
 
 ## What does not belong here
 
@@ -44,7 +44,7 @@ A skill says *how* to do something ("read the release runbook, ship to TestFligh
 .
 ├── AGENTS.md            rules for AI agents (CLAUDE.md points here)
 ├── constitution/        principles, conventions, work lanes, glossary, working agreements, token economy
-├── studio/              services, client lifecycle, portfolio strategy
+├── studio/              services, client lifecycle
 ├── design/              taste, rules, tokens, pipelines, Figma conventions, references/, patterns/
 ├── platforms/
 │   ├── web/             web defaults, SEO and GEO, launch checklist
@@ -55,7 +55,6 @@ A skill says *how* to do something ("read the release runbook, ship to TestFligh
 ├── decisions/           studio ADRs (MADR)
 ├── investigations/      time-boxed questions and findings
 ├── learning/            concepts and their current level
-├── portfolio/           case studies
 └── feedback/            skill and tooling backlog
 ```
 

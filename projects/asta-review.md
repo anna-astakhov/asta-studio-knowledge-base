@@ -58,7 +58,3 @@ Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloud
 ## Lessons for the studio
 
 - None yet.
-
-## Portfolio
-
-- Case study: not planned.

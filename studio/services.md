@@ -1,6 +1,6 @@
 # Services and direction
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 ## What the studio does today
 
@@ -15,9 +15,7 @@ The former web kit [`template-site-builder`](../projects/template-site-builder.m
 
 ## Own products (iOS)
 
-- Native iOS apps (SwiftUI) built as pet projects.
-- Main purpose: **product portfolio cases** that show end-to-end product work. Side effect: an app may find users and earn money.
-- See [`portfolio-strategy.md`](portfolio-strategy.md).
+- Native iOS apps (SwiftUI): Anna's own products.
 
 ## Where Anna is heading
 

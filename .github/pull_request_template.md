@@ -18,4 +18,4 @@
 - [ ] Unknowns written as "Not yet documented" with an open question
 - [ ] No duplicated facts; links used instead
 - [ ] No secrets, tokens or client personal data
-- [ ] Index tables updated where relevant (projects, decisions, investigations, portfolio)
+- [ ] Index tables updated where relevant (projects, decisions, investigations)
