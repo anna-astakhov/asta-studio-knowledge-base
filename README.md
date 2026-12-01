@@ -1,6 +1,6 @@
 # asta-studio-knowledge-base
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-29 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 The single source of truth for ASTA Studio: the rules, design standards, platform defaults, procedures and decisions behind every client website and iOS app the studio ships.
 
@@ -47,7 +47,7 @@ A skill says *how* to do something ("read the release runbook, ship to TestFligh
 ├── studio/              services, client lifecycle, portfolio strategy
 ├── design/              taste, rules, tokens, pipelines, Figma conventions, references/, patterns/
 ├── platforms/
-│   ├── web/             web defaults, launch checklist
+│   ├── web/             web defaults, SEO and GEO, launch checklist
 │   ├── ios/             SwiftUI stack, HIG checklist, release checklist
 │   └── shared/          accounts and ownership
 ├── runbooks/            new web client, client handoff, new iOS project, TestFlight release

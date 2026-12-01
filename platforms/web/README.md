@@ -23,15 +23,14 @@ Unless the brief says otherwise:
 - **Contact form** to Telegram, email or Google Sheets (any combination), with Cloudflare Turnstile against spam. The kit's form module is the reference implementation; extract it once into a reusable piece when the first new site needs a form.
 - **Analytics** behind an own consent banner (Consent Mode v2): rejecting loads no analytics.
 - **Legal pages:** privacy policy and imprint with the real operator.
-- **SEO basics:** titles, descriptions, social preview image, `robots.txt`, sitemap, favicon.
-- **AI-search visibility:** JSON-LD and `/llms.txt`.
+- **SEO and GEO** (search engines and AI search) by [`seo-geo.md`](seo-geo.md): canonical URLs, titles and descriptions, social preview image, `robots.txt` and sitemap, JSON-LD, `/llms.txt`, all AI bots allowed, content written answer-first, Search Console, Bing Webmaster Tools and AI-referral tracking.
 - **Security headers:** CSP and the usual headers in `public/_headers` (works on Cloudflare and Netlify).
 - **Quality bar:** Lighthouse (mobile) performance ≥ 90, accessibility ≥ 95, best practices ≥ 90; the rules in [`../../design/rules.md`](../../design/rules.md).
 - **Unverifiable facts** (prices, numbers, testimonials) are marked `toConfirm`, never invented.
 
 ## Client review
 
-Moodboard and wireframe are reviewed in the hub [`asta-review`](../../projects/asta-review.md): the client opens a secret link, pins comments and approves; each approval is a frozen snapshot with a fingerprint and a date, kept in the hub's history. Claude drafts the wireframe as `wireframe.json` (schema at `https://asta-review.zhmenka.workers.dev/wireframe.schema.json`) and Anna imports it. After the wireframe is approved, Anna downloads `wireframe.json` and `approval.md` and Claude commits both to the client repo, so the repo holds a copy of the contract. The design stage and the built site are still approved on the preview link and recorded in the client repo. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
+About, moodboard and wireframe are made and approved in the review hub [`asta-review`](../../projects/asta-review.md) (https://review.annaastakhova.com): the client opens a secret link (no account), pins comments and approves; each approval is a frozen snapshot with a fingerprint and a date, kept in the hub's history. Claude drafts the wireframe as `wireframe.json` (schema at https://review.annaastakhova.com/wireframe.schema.json) and Anna imports it. After approval, Anna downloads the exports (`about.md`, `wireframe.json` + `approval.md`) and Claude commits them to the client repo, so the repo holds a copy of the contract. Design and build are approved on the site's preview link, and Claude records the approval (what, when, by whom, link) in `docs/approvals.md`. See [`../../studio/client-lifecycle.md`](../../studio/client-lifecycle.md).
 
 ## Never suggest
 
@@ -44,6 +43,7 @@ Framer, Vercel, or a fixed section order for landings.
 
 ## Checklists
 
+- [`seo-geo.md`](seo-geo.md): SEO and GEO standard (technical, content, analytics).
 - [`launch-checklist.md`](launch-checklist.md): before and after a site goes live.
 
 ## Open questions

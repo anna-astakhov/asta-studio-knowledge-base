@@ -8,7 +8,7 @@ Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 | Platform | web |
 | Status | live: first client project (Наталія Суховілова) approved through all three stages |
 | Repository | https://github.com/anna-astakhov/asta-review (private) |
-| Live | https://review.annaastakhova.com (owner area `/admin` behind Cloudflare Access; clients open `/p/…` secret links) |
+| Live | https://review.annaastakhova.com (owner area `/admin` behind Cloudflare Access; clients open `/p/…` secret links; `workers.dev` address turned off in `v0.1.2`) |
 | Client | — |
 | Package | — |
 | Started | 2026-11-28 |
@@ -36,7 +36,7 @@ Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloud
 ## Key decisions (2026-11-28, with Anna)
 
 - One hub for all clients (not a copy inside each site). Stack: Astro on Cloudflare Workers, D1, R2; owner signs in with Google through Cloudflare Access.
-- Stages: About, Moodboard, Wireframe. No design stage: after the design is applied, Anna sends the client the site link and the approval is recorded in the client repo.
+- Stages: About (five sections, approved by the client like the others; added 2026-11-30), Moodboard, Wireframe. No design stage: after the design is applied, Anna sends the client the site link and the approval is recorded in the client repo.
 - Wireframe blocks: one universal grey set, starting from the template's 15 blocks with studio-rule fixes; a stylish redesign of the set is a later change.
 - Look: the template's PR #10 panel, polished to `design/rules.md` and `design/taste.md`.
 
@@ -51,6 +51,8 @@ Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloud
 
 ## Open questions
 
+- Panel typeface: decided 2026-11-30, Google Sans (and Google Sans Code for colour values), see `src/styles/tokens.css` in the repo.
+- Custom domain: decided, `review.annaastakhova.com`.
 - Stylish redesign of the wireframe block set: a later change.
 
 ## Lessons for the studio

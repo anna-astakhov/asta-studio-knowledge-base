@@ -1,6 +1,6 @@
 # Accounts and ownership
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
 
 Who owns which account, and how secrets are handled. The rule: **the client owns the client's things from the start**; moving ownership later is slower and riskier.
 
@@ -13,6 +13,9 @@ Who owns which account, and how secrets are handled. The rule: **the client owns
 | Production hosting (Cloudflare by default, Netlify as an exception) | As above | Owner | |
 | GitHub repository | Anna, until transferred | Owner | Transfer via Settings → General → Danger Zone → Transfer ownership |
 | GA4 property | Client | Administrator | Add the client as Administrator |
+| Google Search Console (domain property) | Client | Owner while building, verified by DNS | Add the client as Owner; see [`../web/seo-geo.md`](../web/seo-geo.md#3-analytics) |
+| Bing Webmaster Tools | Client | Administrator | Can import the site from Search Console |
+| Google Business Profile | Client | Manager | Only for businesses with an address or service area |
 | Lead inbox / Google Sheet | Client | Shared | |
 | Shopify store | Client | Collaborator or staff account | Not yet documented in detail |
 
