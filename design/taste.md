@@ -1,6 +1,6 @@
 # Taste
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-28 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 Anna's design preferences, so explorations start close to what she likes and do not repeat rejected ideas. Filled during onboarding (`asta-studio-core:onboard`) and updated after each `direction.md` that reveals a preference.
 
@@ -51,4 +51,4 @@ The generic "AI-generated" UI look. In particular:
 
 ## Open questions
 
-- Шрифторіз weighs a lot of context (the author, their history, their political stance), not one simple list, so for now the check stays with Anna. Can it be automated at all? See `feedback/skill-backlog.md` #4.
+- Шрифторіз weighs a lot of context (the author, their history, their political stance), not one simple list, so for now the check stays with Anna. An official MCP exists but needs a paid plan, which Anna declined (2026-12-01). See `feedback/skill-backlog.md` #4.
