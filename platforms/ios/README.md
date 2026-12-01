@@ -14,6 +14,8 @@ Native iOS apps: Anna's own products.
 | Minimum iOS version | iOS 26 | Decided ([ADR 0003](../../decisions/0003-ios-minimum-version.md)) |
 | App architecture | SwiftUI + `@Observable`, domain logic in a local Swift package | Decided ([ADR 0004](../../decisions/0004-ios-app-architecture.md)) |
 | Persistence | SwiftData with a CloudKit-compatible schema, local first | Decided ([ADR 0005](../../decisions/0005-ios-persistence.md)); tiny apps may use files |
+| Library and mechanics | User data in a stable library module and store; changeable mechanics in their own modules and store, referring by ID | Decided ([ADR 0007](../../decisions/0007-ios-library-and-mechanics.md)) while mechanics still change |
+| CI | Self-hosted GitHub runner on Anna's Mac; changed-files gate on PRs, full gate nightly | Decided ([ADR 0008](../../decisions/0008-ios-ci-self-hosted.md)) |
 | Backend | Not yet decided | Only when an app truly needs sync or accounts |
 | Monetisation | Not yet decided | Decide per app |
 

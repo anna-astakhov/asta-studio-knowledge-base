@@ -168,4 +168,4 @@ After the merge: ADR 0006 "iOS app layout: a stable library and changeable mecha
 
 ## Outcome
 
-Done 2026-12-01: merged into `main` and running on Anna's iPhone with her words intact. Still to do from the recommendation: ADRs 0006 and 0007, `ios-setup` and the new-iOS-project runbook, the project card milestone, case-study material.
+Done 2026-12-01: merged into `main` and running on Anna's iPhone with her words intact. Recommendation done 2026-12-01: [ADR 0007](../decisions/0007-ios-library-and-mechanics.md) (library and mechanics; 0006 was taken), [ADR 0008](../decisions/0008-ios-ci-self-hosted.md) (CI), the new-iOS-project runbook and `ios-setup`, the project card milestone; case-study notes in the lehit repo (`docs/case-study-notes.md`).
