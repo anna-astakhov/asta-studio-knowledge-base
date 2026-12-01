@@ -1,14 +1,14 @@
 # asta-review
 
-Owner: Anna Astakhova | Last reviewed: 2026-11-30 | Status: draft
+Owner: Anna Astakhova | Last reviewed: 2026-12-01 | Status: draft
 
 | Field | Value |
 |-------|-------|
 | Type | studio-tool |
 | Platform | web |
-| Status | live: built and deployed; no real client project in it yet |
+| Status | live: first client project (Наталія Суховілова) approved through all three stages |
 | Repository | https://github.com/anna-astakhov/asta-review (private) |
-| Live | https://asta-review.zhmenka.workers.dev (owner area `/admin` behind Cloudflare Access; clients open `/p/…` secret links) |
+| Live | https://review.annaastakhova.com (owner area `/admin` behind Cloudflare Access; clients open `/p/…` secret links) |
 | Client | — |
 | Package | — |
 | Started | 2026-11-28 |
@@ -30,7 +30,7 @@ Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloud
 
 ## Where things live
 
-- Spec: `openspec/changes/add-review-hub/` in the repo (proposal, direction, specs, design, tasks).
+- Specs: `openspec/specs/` in the repo; the first change archived in `openspec/changes/archive/2026-12-01-add-review-hub/` (proposal, direction, design, tasks).
 - Reference: the archived [`template-site-builder`](template-site-builder.md) review module (PR #10 for the last panel design); screenshots in the repo's `docs/reference/`.
 
 ## Key decisions (2026-11-28, with Anna)
@@ -45,15 +45,13 @@ Astro 7 (server output) on Cloudflare Workers, D1 (database), R2 (images), Cloud
 | Date | Milestone | Record (approval revision, release tag, version) |
 |------|-----------|--------------------------------------------------|
 | 2026-11-28 | Spec agreed, repo created | `openspec/changes/add-review-hub` |
-| 2026-11-30 | Live on workers.dev with the design-audit fixes; release workflow added | `openspec/changes/add-review-hub` tasks 9.1 to 9.3 |
+| 2026-11-30 | Live on workers.dev with the design-audit fixes; release workflow added | `v0.1.0` |
+| 2026-11-30 | Own address review.annaastakhova.com; workers.dev turned off | `v0.1.1`, `v0.1.2` |
+| 2026-12-01 | Comment mode, drag to swap in the moodboard, project icon; first client project approved; change archived | `v0.1.3`, PR anna-astakhov/asta-review#4 |
 
 ## Open questions
 
-- Google login: Access still uses the Cloudflare account login. Switching to Google needs 2-Step Verification on Anna's Google account first (repo `docs/setup.md`, step 6).
-- Releases from GitHub: Anna creates the Cloudflare API token and adds the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets (repo `docs/setup.md`, step 9). Until then deploys run from Anna's computer.
-- First real project: create it with Anna and run a client through moodboard and wireframe approval.
-- Panel and block redesign: in progress on the repo branch `change/add-review-hub`.
-- Custom domain for the hub: Not yet documented.
+- Stylish redesign of the wireframe block set: a later change.
 
 ## Lessons for the studio
 
