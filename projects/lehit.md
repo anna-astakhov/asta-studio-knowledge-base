@@ -71,6 +71,7 @@ Still open:
 | 2026-11-28 | Chosen as the first iOS pilot; private GitHub repo created | `main` at `2c2703e` |
 | 2026-11-29 | Studio migration planned: rebuild in place on `migration/studio` as a stable library (words, progress) plus changeable mechanics (packs, decks, learning, onboarding); old Mac UI removed; OpenSpec and CI on a self-hosted runner | [investigation](../investigations/2026-11-lehit-studio-migration.md) |
 | 2026-12-01 | Studio migration merged into `main` (PRs #2–#13): two stores (library, play), five LehitKit modules, one model per mechanic, OpenSpec specs, CI on `anna-mac`; installed on Anna's iPhone with every word kept. Debug test profiles (Mine, Half a year, Newcomer) for testing stages of use | [investigation](../investigations/2026-11-lehit-studio-migration.md), ADRs 0007–0008 |
+| 2026-12-03 | Ukrainian word in Add word: dictionary reverse lookup (up to four English words with definitions), Apple Translation as fallback; first feature through the full studio flow after the migration (explore → spec → build → CI → archive) | PR #18, `openspec/changes/archive/2026-12-03-add-word-from-ukrainian` |
 
 ## Lessons for the studio
 

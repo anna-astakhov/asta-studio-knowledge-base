@@ -21,6 +21,11 @@ Native iOS apps: Anna's own products.
 
 The first pilot is [Lehit](../../projects/lehit.md). Each "decide in the first pilot" item became an ADR in [`../../decisions/`](../../decisions/README.md) so the next app starts from it.
 
+## Pitfalls
+
+- **Apple Translation framework does not run in the simulator** (iOS 26/27): `.translationTask` shows "Translation is not supported on simulated devices". Design the fallback state so it is testable in the simulator; check the translator on a device (Lehit, 2026-12-03).
+- **The simulator's text input tool cannot type Cyrillic.** For UI tests and screenshots, prefill the field through a debug launch state instead (Lehit, 2026-12-03).
+
 ## Checklists
 
 - [`hig-checklist.md`](hig-checklist.md): design and accessibility checks for every screen.
